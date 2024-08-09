@@ -464,7 +464,7 @@ The graphics that can be generated include:
 
 HAFS graphics can be run as part of the HAFS workflow. To do so, turn on emcgraphics by adding config.run_emcgraphics=yes into the cronjob driver <br/>
 Example: In the driver, set _config.run_emcgraphics=yes_ <br/>
-![alt text](https://github.com/chuankaiwang/test1/blob/main/Picture12.png)
+![alt text](https://github.com/chuankaiwang/test1/blob/main/Picture12_1.png)
 
 It can also be run from the HAFS graphics package, using the following drivers in _/path-of-hafs-directory/hafs_graphics/run_: 
 * jobhafsATCF.sh <br/>
@@ -503,6 +503,7 @@ Lastly, you can run the Python scripts manually.
     cartopyDataDir: /work/noaa/hwrf/noscrub/local/share/cartopy<br/>
 
 4. Run a Python script<br/>
+  _To avoid core dump error on Hercules: $ export QT_QPA_PLATFORM=offscreen_ <br/>
   $ ipython <br/>
   $ run plot_storm_ohc.py<br/>
   $ display IDALIA10L.2023082718.HFSA.ocean.storm_ohc.f024.png<br/>
