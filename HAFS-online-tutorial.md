@@ -66,7 +66,7 @@ This section provides the instructions to obtain the source code from the HAFS G
 
 ### 1. Creating directory 
 
-Before cloning the HAFS repository, you will need to create a directory to copy the source code and run HAFS, tokeep the tutorial tests separte from other work. 
+Before cloning the HAFS repository, you will need to create a directory to copy the source code and run HAFS, to keep the tutorial tests separate from other work. 
 
 $ mkdir -p /path-of-hafs-directory/<br/>
 $ cd /path-of-hafs-directory/<br/>
@@ -74,7 +74,7 @@ $ cd /path-of-hafs-directory/<br/>
 
 ### 2. Cloning the HAFS Github repository
 
-Once you are in the directory where you want to copy the source code,the next step is to clone the source code from the HAFS Github repository using the following command:<br/>
+Once you are in the directory where you want to copy the source code, the next step is to clone the source code from the HAFS Github repository using the following command:<br/>
 
 $ git clone <-b BRANCH> --recursive https://github.com/hafs-community/HAFS.git ./
 
@@ -321,7 +321,7 @@ $ ls /work2/noaa/hwrf/tutorial/scrub/${USER}/hafs_202405_tutorial_test0/com/2021
 
 #### Viewing results using NCVIEW
 
-After succesfully running HAFS, check forecast job log and results use ncview to view forecast history outputs (atmfhhh.nc,sfcfhhh.nc, e.g.)<br/>
+After successfully running HAFS, check forecast job log and results use ncview to view forecast history outputs (atmfhhh.nc,sfcfhhh.nc, e.g.)<br/>
 
 Load the necessary modules:<br/>
 $ module use /path-of-hafs-directory/modulefiles <br/>
@@ -347,7 +347,7 @@ This will show the 12-h forecast results
 
 ### Test 1: Regional storm-focused moving-nesting configuration
 
-The test described in this section is similar to Test 0 that employed a regional standalone 6-km resolution storm-focused configuration, but this time using moving-nesting. This test will generate a 12h forecast for the 20210827 12Z cycle of Hurricane Ida (2021), with a regional coarse-resolution storm-focused moving-nesting configuration with the Extended Schmidt Gnomonic (ESG grid). This test uses a 12-km resolution parent domain with a 4-km resolution storm-following moving nest. For initial conditions (IC) we will use GFS NetCDF format analysis, and 0.25 degree resolution grib2 formast forecast for lateral boundary conditions (LBC) The test is a coldstart run from GFS. We won't be using vortex initialization or data assimilation. The test uses an atmospheric only configuration, with no ocean coupling and uses a HAFSv2A-like NATL physics suite (with Thompson microphysics). As shown in the diagram below, the workflow of this test is similar to the workflow for Test 0, with the addition of the atm_prep_mvnest task.  <br/>
+The test described in this section is similar to Test 0 that employed a regional standalone 6-km resolution storm-focused configuration, but this time using moving-nesting. This test will generate a 12h forecast for the 20210827 12Z cycle of Hurricane Ida (2021), with a regional coarse-resolution storm-focused moving-nesting configuration with the Extended Schmidt Gnomonic (ESG grid). This test uses a 12-km resolution parent domain with a 4-km resolution storm-following moving nest. For initial conditions (IC) we will use GFS NetCDF format analysis, and 0.25 degree resolution grib2 format forecast for lateral boundary conditions (LBC) The test is a coldstart run from GFS. We won't be using vortex initialization or data assimilation. The test uses an atmospheric only configuration, with no ocean coupling and uses a HAFSv2A-like NATL physics suite (with Thompson microphysics). As shown in the diagram below, the workflow of this test is similar to the workflow for Test 0, with the addition of the atm_prep_mvnest task.  <br/>
 
 #### Checking the cronjob driver
 
@@ -378,7 +378,7 @@ After reviewing the configuration, it is time to run the driver. To do so change
    > */4 * * * * /bin/sh -l -c /path-of-hafs-directory/rocoto/cronjob_hafs_tutorial_test1.sh >> /path-of-hafs-directory/rocoto/cronjob_hafs_tutorial_test1.log 2>&1
  <br/>
 
-The cronjob driver should also have submitted the launch or other jobs/tasks, incluiding the atm_prep_mvnest task.<br/>
+The cronjob driver should also have submitted the launch or other jobs/tasks, including the atm_prep_mvnest task.<br/>
 
 ### Test 3: Vortex initialization/Data assimilation (VI/DA) and MOM6 coupling configuration
 
@@ -415,7 +415,7 @@ After reviewing the configuration, it is time to run the driver. To do so change
    > */4 * * * * /bin/sh -l -c /path-of-hafs-directory/rocoto/cronjob_hafs_tutorial_test3.sh >> /path-of-hafs-directory/rocoto/cronjob_hafs_tutorial_test3.log 2>&1
  <br/>
 
-The cronjob driver should also have submitted the launch or other jobs/tasks, incluiding tasks atm_init, atm_vi, ocn_prep, analysis_merge, ocn_post.<br/>
+The cronjob driver should also have submitted the launch or other jobs/tasks, including tasks atm_init, atm_vi, ocn_prep, analysis_merge, ocn_post.<br/>
 
 
 ![alt text](https://github.com/chuankaiwang/test/blob/chuankai/Picture10.png)
