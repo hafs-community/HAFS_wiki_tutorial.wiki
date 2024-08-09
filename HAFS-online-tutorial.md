@@ -22,7 +22,7 @@ Hercules login nodes are available externally via SSH.
     - Putty: https://www.putty.org/
     - Xming: https://sourceforge.net/projects/xming/
   - You can login using Putty as shown below:
-![alt text](https://github.com/chuankaiwang/test/blob/chuankai/Picture2_1.png)
+![alt text](https://github.com/chuankaiwang/test1/blob/Picture2_1.png)
 
   - To use Windows PowerShell<br/>
     $env:DISPLAY='localhost:0.0'<br/>
