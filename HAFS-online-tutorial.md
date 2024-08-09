@@ -432,7 +432,7 @@ $ ls -la<br/>
 
 The model CCPP suites are located under:<br/>
 $ cd /path-of-hafs-directory/sorc/hafs_forecast.fd/FV3/CCPP/suites<br/>
-$ ls l- <br/>
+$ ls -l <br/>
 
 To view and modify the model namelists change into the parm directory<br/>
 $ cd /path-of-hafs-directory/parm/forecast<br/>
