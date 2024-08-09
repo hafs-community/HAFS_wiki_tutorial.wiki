@@ -153,7 +153,7 @@ A total of 107 deaths were attributed to Ida, including 87 in the USA and 20 in 
 
 
 
-![alt text](https://github.com/chuankaiwang/test/blob/chuankai/Picture1.png)
+![alt text](https://github.com/chuankaiwang/test1/blob/main/Picture1.png)
 
 
 
@@ -175,7 +175,7 @@ $ vi cronjob_hafs_tutorial_test0.sh<br/>
 
 
 
-![alt text](https://github.com/chuankaiwang/test/blob/chuankai/Picture3.png)
+![alt text](https://github.com/chuankaiwang/test1/blob/main/Picture3.png)
 
 
 
@@ -212,7 +212,7 @@ The following files should be generated:
 
 
 
-![alt text](https://github.com/chuankaiwang/test/blob/chuankai/Picture4.png)
+![alt text](https://github.com/chuankaiwang/test1/blob/main/Picture4.png)
 
 
 
@@ -236,7 +236,7 @@ You can use Rocoto commands to check the status and rewind the Rocoto worflow ta
 
 $ rocotostat -w hafs-hafs_202405_tutorial_test0-09L-2021082712.xml -d hafs-hafs_202405_tutorial_test0-09L-2021082712.db<br/>
 
-![alt text](https://github.com/chuankaiwang/test/blob/chuankai/Picture5.png)
+![alt text](https://github.com/chuankaiwang/test1/blob/main/Picture5.png)
 
 
 For more information about rocoto: <br/>
@@ -291,7 +291,7 @@ To list the log files:<br/>
 $ ls /work2/noaa/hwrf/tutorial/scrub/${USER}/hafs_202405_tutorial_test0/2021082712/09L <br/>
 
 
-![alt text](https://github.com/chuankaiwang/test/blob/chuankai/Picture6.png)
+![alt text](https://github.com/chuankaiwang/test1/blob/main/Picture6.png)
 
 
 ##### Check workflow products under COMhafs
@@ -316,7 +316,7 @@ $ ls /work2/noaa/hwrf/tutorial/scrub/${USER}/hafs_202405_tutorial_test0/com/2021
 
 
 
-![alt text](https://github.com/chuankaiwang/test/blob/chuankai/Picture7.png)
+![alt text](https://github.com/chuankaiwang/test1/blob/main/Picture7.png)
 
 
 #### Viewing results using NCVIEW
@@ -360,8 +360,8 @@ $ vi cronjob_hafs_tutorial_test1.sh<br/>
 
 Before running the cronjob driver, we are going to review the configuration of the run, to make sure it matches the intended configuration. To do so, we change into the parm directory and check the configuration file defined in the cronjob driver _hafs_tutorial_test1.conf_<br/>
 
-![alt text](https://github.com/chuankaiwang/test/blob/chuankai/Picture8.png)
-![alt text](https://github.com/chuankaiwang/test/blob/chuankai/Picture9.png)
+![alt text](https://github.com/chuankaiwang/test1/blob/main/Picture8.png)
+![alt text](https://github.com/chuankaiwang/test1/blob/main/Picture9.png)
 
 
 #### Running the cronjob driver 
@@ -418,7 +418,7 @@ After reviewing the configuration, it is time to run the driver. To do so change
 The cronjob driver should also have submitted the launch or other jobs/tasks, including tasks atm_init, atm_vi, ocn_prep, analysis_merge, ocn_post.<br/>
 
 
-![alt text](https://github.com/chuankaiwang/test/blob/chuankai/Picture10.png)
+![alt text](https://github.com/chuankaiwang/test1/blob/main/Picture10.png)
 
 #### Plotting VI binary output files 
 
@@ -442,7 +442,7 @@ The cronjob driver of Test 3, contains a section that allows to run the test usi
 Now, on top of Test 3, data assimilation through GSI is further turned on<br/>
 
 The workflow will look as following:<br/>
-![alt text](https://github.com/chuankaiwang/test/blob/chuankai/Picture11.png)
+![alt text](https://github.com/chuankaiwang/test1/blob/main/Picture11.png)
 
 ## HAFS Graphics 
 
@@ -464,7 +464,7 @@ The graphics that can be generated include:
 
 HAFS graphics can be run as part of the HAFS workflow. To do so, turn on emcgraphics by adding config.run_emcgraphics=yes into the cronjob driver <br/>
 Example: In the driver, set _config.run_emcgraphics=yes_ <br/>
-![alt text](https://github.com/chuankaiwang/test/blob/chuankai/Picture12.png)
+![alt text](https://github.com/chuankaiwang/test1/blob/main/Picture12.png)
 
 It can also be run from the HAFS graphics package, using the following drivers in _/path-of-hafs-directory/hafs_graphics/run_: 
 * jobhafsATCF.sh <br/>
