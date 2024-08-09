@@ -380,6 +380,69 @@ After reviewing the configuration, it is time to run the driver. To do so change
 
 The cronjob driver should also have submitted the launch or other jobs/tasks, including the atm_prep_mvnest task.<br/>
 
+### Test 2: Regional storm-focused moving-nesting configuration with HFSB-like physics
+
+This test is similar to Test 1, and uses the same configuration and initial conditions as Test 1, but with HFSB-like physics. The purpose of this section is to demonstrate how to change physics in HAFS. This test generates a 12h forecast for the 20210827 12Z cycle of Hurricane Ida (2021). 
+
+#### Checking the cronjob driver
+
+To run HAFS with the configuration described above we are going to use the cronjob driver _cronjob_hafs_tutorial_test2.sh_. To do so you will first have to change into the rocoto directory where the cronjob driver is located, and check that the script has the right information, making sure that the HOMEhafs dir is correct. 
+
+$ cd /path-of-hafs-directory/rocoto <br/>
+$ vi cronjob_hafs_tutorial_test2.sh<br/>
+
+#### Reviewing the configuration 
+
+Before running the cronjob driver, we are going to review the configuration of the run, to make sure it matches the intended configuration. To do so, we change into the parm directory and check the configuration file defined in the cronjob driver _hafs_tutorial_test2.conf_<br/>
+
+To see the differences between the configuration of Test 1 and Test 2, use the following command to list the differences: <br/>
+
+$ diff hafs_tutorial_test1.conf hafs_tutorial_test2.conf 
+
+#### Running the cronjob driver 
+
+After reviewing the configuration, it is time to run the driver. To do so change back into the rocoto directory and execute the driver. The cronjob driver should also have submitted the launch or other jobs/tasks  <br/>
+
+1. Manually:<br/>
+   $ ./cronjob_hafs_tutorial_test2.sh
+   
+2. Set up a cron task to run periodically:<br/>
+   On Hercules, cron is only available on the hercules-login-1 node<br/>
+   $ ssh hercules-login-1<br/>
+   $ crontab -e <br/>
+   > */4 * * * * /bin/sh -l -c /path-of-hafs-directory/rocoto/cronjob_hafs_tutorial_test2.sh >> /path-of-hafs-directory/rocoto/cronjob_hafs_tutorial_test2.log 2>&1
+ <br/>
+
+#### Modifying Physics in HAFS 
+
+To modify physics in HAFS:<br/>
+
+1. Create a CCPP suite with the schemes you want<br/>
+2. Compile the code with this suite<br/>
+3. Modify the namelists<br/>
+
+The model physics schemes are located under:<br/>
+$ cd /path-of-hafs-directory/sorc/hafs_forecast.fd/FV3/CCPP/physics/physics<br/>
+$ ls -la <br/>
+
+To look at, for example, PBL scheme codes:<br/>
+$ cd PBL<br/>
+$ cd SATMEDMF<br/>
+$ ls -la<br/>
+
+The model CCPP suites are located under:<br/>
+$ cd /path-of-hafs-directory/sorc/hafs_forecast.fd/FV3/CCPP/suites<br/>
+$ ls l- <br/>
+
+To view and modify the model namelists change into the parm directory<br/>
+$ cd /path-of-hafs-directory/parm/forecast<br/>
+$ cd regional <br/>
+$ ls <br/>
+
+To view and modify, for example namelist input.nml.tmp <br/>
+$ vi input.nml.tmp <br/>
+
+
 ### Test 3: Vortex initialization/Data assimilation (VI/DA) and MOM6 coupling configuration
 
 This practical test explores a coupled configuration with VI and DA. Similar to Test 1, this test generates a 12h forecast for the 20210827 12Z cycle of Hurricane Ida (2021) using a moving nest, where the parent domain has a 12-km resolution, and the moving nest has a 4-km resolution. This test uses VI and MOM6 ocean coupling, but without DA and one-way wave (WW3) coupling turned off. A shown in the diagram below, the workflow now includes tasks atm_init, atm_vi, analysis_merge, ocn_prep and ocn_post.<br/>
