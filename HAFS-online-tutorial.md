@@ -196,6 +196,8 @@ As shown in the example above, the cronjob driver establishes the cycle and stor
 
 Before running the cronjob driver, we are going to review the configuration of the run, to make sure it matches the intended configuration. To do so, we change into the parm directory and check the configuration file defined in the cronjob driver _hafs_regional_atm.conf_<br/>
 
+![](https://github.com/nriveratorres-NOAA/hafs_wiki_test/blob/main/test0_configuration_1.png)
+![](https://github.com/nriveratorres-NOAA/hafs_wiki_test/blob/main/test0_configuration_2.png)
 
 
 #### Running the cronjob driver 
