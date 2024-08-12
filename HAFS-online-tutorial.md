@@ -161,7 +161,17 @@ A total of 107 deaths were attributed to Ida, including 87 in the USA and 20 in 
 
 ### Test 0: Regional standalone 6km resolution storm-focused configuration
 
-This first test will generate a 12h forecast for the 20210827 12Z cycle of Hurricane Ida (2021), using a regional standalone 6-km resolution storm-focused configuration with the Extended Schmidt Gnomonic (ESG grid), with no moving nest. The run uses GFS (Global Forecast System) 0.25 degree resolution grib2 format input data for atmospheric initial and lateral boundary conditions. The test is a coldstart run from GFS. We won't be using vortex initialization or data assimilation. The test uses an atmospheric only configuration, with no ocean coupling and uses the GFDL MP scheme. 
+This first test will generate a 12h forecast for the 20210827 12Z cycle of Hurricane Ida (2021), using a regional standalone 6-km resolution storm-focused configuration with the Extended Schmidt Gnomonic (ESG grid), with no moving nest. The run uses GFS (Global Forecast System) 0.25 degree resolution grib2 format input data for atmospheric initial and lateral boundary conditions. The test is a coldstart run from GFS. We won't be using vortex initialization or data assimilation. The test uses an atmospheric only configuration, with no ocean coupling and uses the GFDL MP scheme. This test will use the default workflow without DA/coupling, and include the following tasks:<br/>
+
+* launch 
+* atm_prep
+* atm_ic
+* atm_lbc
+* forecast
+* atm_post
+* output 
+* archive 
+
 
 #### Checking the cronjob driver
 
