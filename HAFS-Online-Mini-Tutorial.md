@@ -1,4 +1,4 @@
-# Welcome to HAFS online tutorial
+# Welcome to HAFS online mini tutorial
 
 This tutorial serves as a guide to learning how to use the Hurricane and Forecast System (HAFS) through a series of practical tests that explore the various capabilities of the model. 
 
