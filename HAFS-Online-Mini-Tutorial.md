@@ -120,11 +120,8 @@ Ida is one of the costliest Atlantic hurricanes in the United States, having cau
 A total of 107 deaths were attributed to Ida, including 87 in the USA and 20 in Venezuela.</br>
 
 
+![Picture1](https://github.com/user-attachments/assets/78679576-ae94-4b30-994e-fa657812b7ae)***Figure (a)** Best track positions for Hurricane Ida, 26 August–1 September 2021. **(b)** Selected wind observations and best track maximum sustained surface wind speed curve for Hurricane Ida, 26 August–1 September 2021. **(c)** NWS WSR-88D radar reflectivity of Ida making landfall at 1658 UTC 29 August. Courtesy of NWS WFO Lake Charles.  Source: [NHC report](https://www.nhc.noaa.gov/data/tcr/AL092021_Ida.pdf)*
 
-
-
-
-![alt text](https://github.com/chuankaiwang/test1/blob/main/Picture1.png)
 
 
 
@@ -154,9 +151,8 @@ $ vi cronjob_hafs_tutorial_test0.sh<br/>
 
 
 
+![Picture3](https://github.com/user-attachments/assets/12e2f9d7-c86d-468a-8584-ac0d4ebd8732)
 
-
-![alt text](https://github.com/chuankaiwang/test1/blob/main/Picture3.png)
 
 
 
