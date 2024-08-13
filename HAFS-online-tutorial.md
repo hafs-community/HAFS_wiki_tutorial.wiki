@@ -537,6 +537,9 @@ The graphics that can be generated include:
 * Atmos - To plot variables like mean sea level pressure, surface temperature, heat fluxes, vertical wind shear<br/>
 * Ocean - To plot sea surface temperature, sea surface salinity, ocean heat content <br/>
 
+
+![](https://github.com/nriveratorres-NOAA/hafs_wiki_test/blob/main/hafs_graphs.png)
+
 HAFS graphics can be run as part of the HAFS workflow. To do so, turn on emcgraphics by adding config.run_emcgraphics=yes into the cronjob driver <br/>
 Example: In the driver, set _config.run_emcgraphics=yes_ <br/>
 ![alt text](https://github.com/chuankaiwang/test1/blob/main/Picture12_1.png)
@@ -582,6 +585,8 @@ Lastly, you can run the Python scripts manually.
   $ ipython <br/>
   $ run plot_storm_ohc.py<br/>
   $ display IDALIA10L.2023082718.HFSA.ocean.storm_ohc.f024.png<br/>
+
+![](https://github.com/nriveratorres-NOAA/hafs_wiki_test/blob/main/hafs_graphs_2.png)
   
 
 ## References
