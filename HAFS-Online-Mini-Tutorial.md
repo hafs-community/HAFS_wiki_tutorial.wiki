@@ -190,8 +190,8 @@ The following files should be generated:
 
 
 
+![Picture4](https://github.com/user-attachments/assets/227a1cb8-f51e-4120-b027-751d5d93fb35)
 
-![alt text](https://github.com/chuankaiwang/test1/blob/main/Picture4.png)
 
 
 
@@ -209,7 +209,7 @@ You can use Rocoto commands to check the status and rewind the Rocoto worflow ta
 
 $ rocotostat -w hafs-hafs_202405_tutorial_test0-09L-2021082712.xml -d hafs-hafs_202405_tutorial_test0-09L-2021082712.db<br/>
 
-![alt text](https://github.com/chuankaiwang/test1/blob/main/Picture5.png)
+![Picture5](https://github.com/user-attachments/assets/e135b391-4218-4ba0-b6ac-2a952f18b6c2)
 
 
 For more information about rocoto: <br/>
@@ -263,8 +263,7 @@ WORKhafs=/work2/noaa/hwrf/tutorial/scrub/${USER}/hafs_202405_tutorial_test0/2021
 To list the log files:<br/>
 $ ls /work2/noaa/hwrf/tutorial/scrub/${USER}/hafs_202405_tutorial_test0/2021082712/09L <br/>
 
-
-![alt text](https://github.com/chuankaiwang/test1/blob/main/Picture6.png)
+![Picture6](https://github.com/user-attachments/assets/2ba61b9e-f3c7-4a2f-aaa1-4115c18f2185)
 
 
 ##### Check workflow products under COMhafs
@@ -287,9 +286,7 @@ COMhafs=/work2/noaa/hwrf/tutorial/scrub/${USER}/hafs_202405_tutorial_test0/com/2
 
 $ ls /work2/noaa/hwrf/tutorial/scrub/${USER}/hafs_202405_tutorial_test0/com/2021082712/09L <br/>
 
-
-
-![alt text](https://github.com/chuankaiwang/test1/blob/main/Picture7.png)
+![Picture7](https://github.com/user-attachments/assets/f3f2b7b2-a46c-4cb0-baa3-28c9fd1c854a)
 
 
 #### Viewing results using NCVIEW
@@ -333,8 +330,9 @@ $ vi cronjob_hafs_tutorial_test1.sh<br/>
 
 Before running the cronjob driver, we are going to review the configuration of the run, to make sure it matches the intended configuration. To do so, we change into the parm directory and check the configuration file defined in the cronjob driver _hafs_tutorial_test1.conf_<br/>
 
-![alt text](https://github.com/chuankaiwang/test1/blob/main/Picture8.png)
-![alt text](https://github.com/chuankaiwang/test1/blob/main/Picture9.png)
+
+![Picture8](https://github.com/user-attachments/assets/3508d845-4a66-4a8c-a204-70edbd60a62c)
+![Picture9](https://github.com/user-attachments/assets/10492434-2caf-4c36-993b-5b2a9bbba472)
 
 
 #### Running the cronjob driver 
@@ -453,8 +451,8 @@ After reviewing the configuration, it is time to run the driver. To do so change
 
 The cronjob driver should also have submitted the launch or other jobs/tasks, including tasks atm_init, atm_vi, ocn_prep, analysis_merge, ocn_post.<br/>
 
+![Picture10](https://github.com/user-attachments/assets/34a1593b-eefc-4b2a-a910-bd9a8cc8f0da)
 
-![alt text](https://github.com/chuankaiwang/test1/blob/main/Picture10.png)
 
 #### Plotting VI binary output files 
 
@@ -478,7 +476,8 @@ The cronjob driver of Test 3, contains a section that allows to run the test usi
 Now, on top of Test 3, data assimilation through GSI is further turned on<br/>
 
 The workflow will look as following:<br/>
-![alt text](https://github.com/chuankaiwang/test1/blob/main/Picture11.png)
+![Picture11](https://github.com/user-attachments/assets/9a7e3b88-22c2-4fad-92f9-2348e73741e7)
+
 
 ## HAFS Graphics 
 
