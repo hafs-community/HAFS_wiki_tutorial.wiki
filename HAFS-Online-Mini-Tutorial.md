@@ -120,7 +120,7 @@ The practical tests in this tutorial will guide you to further explore and compr
 
 ## Online Tutorial Test Cases
 
-### Test case (Hurricane Ida 2021 09L)
+### Test case (Hurricane Ida 09L 2021)
 
 Hurricane Ida made landfall near Port Fourchon, Louisiana, on August 29, 2021, as a Category 4 hurricane with sustained winds of 150 mph. 
 Ida is one of the costliest Atlantic hurricanes in the United States, having caused at least $75.25 billion (2021 USD) in damages.
