@@ -2,8 +2,6 @@
 
 This tutorial serves as a guide to learning how to use the Hurricane and Forecast System (HAFS) through a series of practical tests that explore the various capabilities of the model. 
 
-This tutorial is based on the latest version of HAFS, and contains information about the prerequisites, installation and building process that are also available in the [HAFS User's Guide](https://hafs.readthedocs.io/en/latest/index.html). The tests can be run in any order, although it is recommended to follow the established order for a better understanding of the model. 
-
 ## Prerequisites and setting environment 
 
 The examples in this tutorial are tailored be run on the Mississippi State University's High Performance Computing System (MSU-HPC). The MSU-HPC consist of two components, [Orion](https://intranet.hpc.msstate.edu/helpdesk/resource-docs/orion_guide.php) and [Hercules](https://intranet.hpc.msstate.edu/helpdesk/resource-docs/hercules_guide.php) that share a InfiniBand interconnect and two Lustre file systems, "/work/" and "/work2/". In this tutorial, we will use Hercules.
@@ -18,18 +16,10 @@ Hercules login nodes are available externally via SSH.
 
 - Linux/Mac users can use the standard ssh client for logging in: ssh -Y username@hercules-login.hpc.msstate.edu
 * Windows users can use one of the well-known clients such as Putty or Windows PowerShell. 
-  - To install Putty and Xming (for X11 window forwarding) if they are not yet installed/available on your device: 
-    - Putty: https://www.putty.org/
-    - Xming: https://sourceforge.net/projects/xming/
-  - You can login using Putty as shown below:
-![alt text](https://github.com/chuankaiwang/test1/blob/main/Picture2_1.png)
 
-  - To use Windows PowerShell<br/>
-    $env:DISPLAY='localhost:0.0'<br/>
-    ssh -Y username@hercules-login.hpc.msstate.edu
 ### 3. Setting up proper environment
 
-After logging into Hercules, the next step is to set up the proper shell environment. To do so, you can edit ~/.bashrc and source ~/.bashrc. This step involves editing files. To become more familiar with text editors and basic commands, refer to the reference section for a Vim cheatsheet. It can also be useful to acquaint yourself with basic Linux commands, see the reference section for a Linux commands cheatsheet. 
+After logging into Hercules, the next step is to set up the proper shell environment. To do so, you can edit ~/.bashrc and source ~/.bashrc<br/>
 
 **Edit .bashrc and add the following:**<br/>
 
@@ -87,6 +77,8 @@ After successfully installing HAFS, check and edit HAFS system.conf, and ensure 
 $ cd /path-of-hafs-directory/parm<br/>
 $ vi system.conf<br/>
 
+
+For example:<br/>
 >disk_project=hwrf<br/>
 tape_project=emc-hwrf<br/>
 cpu_account=hurricane<br/>
@@ -96,6 +88,7 @@ CDNOSCRUB=/work2/noaa/{disk_project}/tutorial/noscrub/{ENV[USER]}/hafstrak<br/>
 CDSCRUB=/work2/noaa/{disk_project}/tutorial/scrub/{ENV[USER]}<br/>
 syndat=/work/noaa/hwrf/noscrub/input/SYNDAT-PLUS<br/>
 
+_Note: This example is based on the EMC hurricane team disk spaces, the user might need to change it depending on the disk spaces they want to use_ <br/>
 
 To run HAFS, change directories and go to the /rocoto directory to modify the workflow driver (e.g. cronjob_hafs.sh). Make sure HOMEhafs is correct<br/>
 
