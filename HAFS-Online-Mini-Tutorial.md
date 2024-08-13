@@ -36,25 +36,6 @@ After logging into Hercules, the next step is to set up the proper shell environ
 $ vi ~/.bashrc <br/>
 > module use /apps/contrib/modulefiles <br/>
 module load rocoto <br/>
-module load noaatools <br/>
-module use /work/noaa/hwrf/soft/modulefiles <br/>
-module load emc-utils/1.1.0 <br/>
-module load imagemagick <br/>
-                         
-**_Optional to alias for slurm related commands in .bashrc_**<br/>
->alias sq='squeue' <br/>
-alias squ='squeue -u ${USER}' <br/>
-alias sqj='squeue -j' <br/>
-alias sqp='squeue -p' <br/>
-alias sqq='squeue -q' <br/>
-alias si='sinfo' <br/>
-alias ssj='scontrol show job' <br/>
-
-**_Also optional to alias for commonly used dirs in .bashrc_**<br/>
->alias tsv2='cd /work2/noaa/hwrf/tutorial/save/${USER}' <br/>
-alias tns2='cd /work2/noaa/hwrf/tutorial/noscrub/${USER}' <br/>
-alias tsc2='cd /work2/noaa/hwrf/tutorial/scrub/${USER}' <br/>
-
 
 **Then source .bashrc**<br/>
 
@@ -584,6 +565,7 @@ Lastly, you can run the Python scripts manually.
   _To avoid core dump error on Hercules: $ export QT_QPA_PLATFORM=offscreen_ <br/>
   $ ipython <br/>
   $ run plot_storm_ohc.py<br/>
+  $ module load imagemagick <br/>
   $ display IDALIA10L.2023082718.HFSA.ocean.storm_ohc.f024.png<br/>
 
 ![](https://github.com/nriveratorres-NOAA/hafs_wiki_test/blob/main/hafs_graphs_2.png)
