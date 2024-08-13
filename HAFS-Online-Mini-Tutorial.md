@@ -510,11 +510,7 @@ The graphics that can be generated include:
 * Ocean - To plot sea surface temperature, sea surface salinity, ocean heat content <br/>
 
 
-![](https://github.com/nriveratorres-NOAA/hafs_wiki_test/blob/main/hafs_graphs.png)
-
 HAFS graphics can be run as part of the HAFS workflow. To do so, turn on emcgraphics by adding config.run_emcgraphics=yes into the cronjob driver <br/>
-Example: In the driver, set _config.run_emcgraphics=yes_ <br/>
-![alt text](https://github.com/chuankaiwang/test1/blob/main/Picture12_1.png)
 
 It can also be run from the HAFS graphics package, using the following drivers in _/path-of-hafs-directory/hafs_graphics/run_: 
 * jobhafsATCF.sh <br/>
@@ -559,11 +555,4 @@ Lastly, you can run the Python scripts manually.
   $ module load imagemagick <br/>
   $ display IDALIA10L.2023082718.HFSA.ocean.storm_ohc.f024.png<br/>
 
-![](https://github.com/nriveratorres-NOAA/hafs_wiki_test/blob/main/hafs_graphs_2.png)
   
-
-## References
-[User Guide Quickstart](https://hafs.readthedocs.io/en/develop/BuildingRunningTesting/QuickStart.html) <br/>
-[User Guide](https://hafs.readthedocs.io/en/develop/Backgroundinfo/index.html) <br/>
-[Vim Cheatsheet](https://devhints.io/vim) <br/>
-[Linux commands cheatsheet](https://linuxconfig.org/linux-commands-cheat-sheet) <br/>
