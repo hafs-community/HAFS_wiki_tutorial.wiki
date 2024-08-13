@@ -85,10 +85,7 @@ The install_hafs.sh script conducts the following steps:<br/>
 After successfully installing HAFS, check and edit HAFS system.conf, and ensure that it has the appropriate configuration<br/>
 
 $ cd /path-of-hafs-directory/parm<br/>
-$ cp system.conf.<'''system'''> system.conf<br/>
 $ vi system.conf<br/>
-
-where <'''system'''> in this case is hercules<br/>
 
 >disk_project=hwrf<br/>
 tape_project=emc-hwrf<br/>
@@ -121,7 +118,7 @@ The practical tests in this tutorial will guide you to further explore and compr
 
 
 
-## Online Tutorial Tests 
+## Online Tutorial Test Cases
 
 ### Test case (Hurricane Ida 2021 09L)
 
@@ -215,15 +212,9 @@ The cronjob driver should also have submitted the launch or other jobs/tasks.
 
 #### Checking and monitoring the Rocoto workflow 
 
-You can check the Slurm jobs through "squ"<br/>
+You can check the Slurm jobs through "squeue"<br/>
 
 $ squeue -u ${USER}
-
-Or through the "qac" command<br/>
-
-$ qac
-
-_Note: if qac command does not work, please run the “gem install rexml” command first._
 
 You can use Rocoto commands to check the status and rewind the Rocoto worflow taks. For example:
 
