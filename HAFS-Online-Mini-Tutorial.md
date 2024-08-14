@@ -50,7 +50,8 @@ Once you are in the directory where you want to copy the source code, the next s
 $ git clone <-b BRANCH> --recursive https://github.com/hafs-community/HAFS.git ./
 
 The BRANCH for this tutorial is [feature/hafs-ncas-m](https://github.com/hafs-community/HAFS/tree/feature/hafs-ncas-m)<br/>
-Simply set <-b BRANCH> option to the branch name, for example: $ git clone -b feature/hafs-ncas-m --recursive https://github.com/hafs-community/HAFS.git ./
+Simply set <-b BRANCH> option to the branch name. <br/>
+For example: _$ git clone -b feature/hafs-ncas-m --recursive https://github.com/hafs-community/HAFS.git ./_
 
 ### 3. Building and installing HAFS
 
