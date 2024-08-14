@@ -88,7 +88,15 @@ CDNOSCRUB=/work2/noaa/{disk_project}/tutorial/noscrub/{ENV[USER]}/hafstrak<br/>
 CDSCRUB=/work2/noaa/{disk_project}/tutorial/scrub/{ENV[USER]}<br/>
 syndat=/work/noaa/hwrf/noscrub/input/SYNDAT-PLUS<br/>
 
-_Note: This example uses the EMC hurricane team disk spaces. You may need to modify the settings to suite your disk space preferences. For reference, 'CDSAVE' is for source code packages, 'CDNOSCRUB' for input data and archives, and 'CDSCRUB' for jobs and workflow to run._ <br/>
+_Note: This example uses the EMC hurricane team configuration. You may need to modify the settings to suite your preferences._ <br/>
+>_For reference:_<br/>
+_disk_project: Project name for disk space._<br/>
+_tape_project: [HPSS](https://hafs.readthedocs.io/en/develop/Reference/Glossary.html#term-HPSS) project name._<br/>
+_cpu_account: CPU account name for submitting jobs to the batch system (may be the same as disk_project)_<br/>
+_archive=disk: Archive location (make sure you have write permission)_<br/>
+_CDSAVE: HAFS parent directory_<br/>
+_CDNOSCRUB: Track files will be copied to this location — contents will not be scrubbed (user must have write permission)_<br/>
+_CDSCRUB: Scrubbed directory for large work files. If scrub is set to yes, this directory will be removed (user must have write permission)_<br/>
 
 To run HAFS, change directories and go to the /rocoto directory to modify the workflow driver (e.g. cronjob_hafs.sh). Make sure HOMEhafs is correct.<br/>
 
