@@ -128,7 +128,7 @@ A total of 107 deaths were attributed to Ida, including 87 in the USA and 20 in 
 
 ### Test 0: Regional standalone 6km resolution storm-focused configuration
 
-This first test will generate a 12h forecast for the 20210827 12Z cycle of Hurricane Ida (2021), using a regional standalone 6-km resolution storm-focused configuration with the Extended Schmidt Gnomonic (ESG grid), with no moving nest. The run uses GFS (Global Forecast System) 0.25 degree resolution grib2 format input data for atmospheric initial and lateral boundary conditions. The test is a coldstart run from GFS. We won't be using vortex initialization or data assimilation. The test uses an atmospheric only configuration, with no ocean coupling and uses the GFDL MP scheme. This test will use the default workflow without DA/coupling, and include the following tasks:<br/>
+This initial test will generate a 12-h forecast for the 20210827 12Z cycle of Hurricane Ida 09L 2021. The test will be conducted using a regional standalone, 6-km resolution storm-focused configuration with the Extended Schmidt Gnomonic (ESG) grid, without a moving nest. The run utilizes GFS (Global Forecast System) 0.25 degree resolution grib2 format input data for atmospheric initial and lateral boundary conditions, and is a cold start run from GFS. The test uses an atmospheric only configuration, with the GFDL MP scheme, and excludes vortex initialization, data assimilation and ocean coupling. This test will use the default workflow, without DA/coupling, which includes the following tasks:<br/>
 
 * launch 
 * atm_prep
@@ -139,6 +139,7 @@ This first test will generate a 12h forecast for the 20210827 12Z cycle of Hurri
 * output 
 * archive 
 
+You can find detailed information about the HAFS workflow [here](https://vlab.noaa.gov/web/osti-modeling/hfip/ncas-m-hafs-summer-colloquium/2024)
 
 #### Checking the cronjob driver
 
@@ -290,7 +291,7 @@ $ ls /work2/noaa/hwrf/tutorial/scrub/${USER}/hafs_202405_tutorial_test0/com/2021
 
 #### Viewing results using NCVIEW
 
-After successfully running HAFS, check forecast job log and results use ncview to view forecast history outputs (atmfhhh.nc,sfcfhhh.nc, e.g.)<br/>
+After successfully running HAFS, check forecast job log and results use ncview to view forecast history outputs (atmfhhh.nc,sfcfhhh.nc, e.g.).<br/>
 
 Load the necessary modules:<br/>
 $ module use /path-of-hafs-directory/modulefiles <br/>
@@ -298,7 +299,7 @@ $ module load hafs.hercules <br/>
 $ module load ncview <br/>
 $ module list <br/>
 
-Change into the directory with the results
+Change into the directory with the results:
 
 $ cd /CDSCRUB_directory/experiment_name/cycle_date_and_time/storm_id/forecast <br/>
 
@@ -316,7 +317,9 @@ This will show the 12-h forecast results
 
 ### Test 1: Regional storm-focused moving-nesting configuration
 
-The test described in this section is similar to Test 0 that employed a regional standalone 6-km resolution storm-focused configuration, but this time using moving-nesting. This test will generate a 12h forecast for the 20210827 12Z cycle of Hurricane Ida (2021), with a regional coarse-resolution storm-focused moving-nesting configuration with the Extended Schmidt Gnomonic (ESG grid). This test uses a 12-km resolution parent domain with a 4-km resolution storm-following moving nest. For initial conditions (IC) we will use GFS NetCDF format analysis, and 0.25 degree resolution grib2 format forecast for lateral boundary conditions (LBC) The test is a coldstart run from GFS. We won't be using vortex initialization or data assimilation. The test uses an atmospheric only configuration, with no ocean coupling and uses a HAFSv2A-like NATL physics suite (with Thompson microphysics). As shown in the diagram below, the workflow of this test is similar to the workflow for Test 0, with the addition of the atm_prep_mvnest task.  <br/>
+The test described in this section is similar to Test 0, which employed a regional standalone 6-km resolution storm-focused configuration. However, this test will use a moving nest. It will generate a 12-h forecast for the 20210827 12Z cycle of Hurricane Ida 09L 2021, using a regional coarse-resolution storm-focused moving-nesting configuration with the ESG grid. This test uses a 12-km resolution parent domain with a 4-km resolution storm-following moving nest. For initial conditions (IC), the test will use the GFS NetCDF format analysis, and the 0.25 degree resolution grib2 format forecast for lateral boundary conditions (LBC). The test is a cold start run from GFS, and vortex initialization or data assimilation will not be used. The test uses an atmospheric-only configuration, with no ocean coupling, and employs the HAFSv2A-like NATL physics suite (with Thompson microphysics). The workflow is similar to the workflow for Test 0, with the addition of the atm_prep_mvnest job.  <br/>
+
+You can find more information about HAFS dynamics and moving nests [here](https://vlab.noaa.gov/web/osti-modeling/hfip/ncas-m-hafs-summer-colloquium/2024)
 
 #### Checking the cronjob driver
 
@@ -352,7 +355,11 @@ The cronjob driver should also have submitted the launch or other jobs/tasks, in
 
 ### Test 2: Regional storm-focused moving-nesting configuration with HFSB-like physics
 
-This test is similar to Test 1, and uses the same configuration and initial conditions as Test 1, but with HFSB-like physics. The purpose of this section is to demonstrate how to change physics in HAFS. This test generates a 12h forecast for the 20210827 12Z cycle of Hurricane Ida (2021). 
+This test is similar to Test 1, using the same configuration and initial conditions, but with HFSB-like physics. 
+
+More information about HAFS physics can be found [here](https://vlab.noaa.gov/web/osti-modeling/hfip/ncas-m-hafs-summer-colloquium/2024)
+
+
 
 #### Checking the cronjob driver
 
