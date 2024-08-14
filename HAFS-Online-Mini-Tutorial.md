@@ -422,13 +422,15 @@ $ vi input.nml.tmp <br/>
 
 ### Test 3: Vortex initialization/Data assimilation (VI/DA) and MOM6 coupling configuration
 
-This practical test explores a coupled configuration with VI and DA. Similar to Test 1, this test generates a 12h forecast for the 20210827 12Z cycle of Hurricane Ida (2021) using a moving nest, where the parent domain has a 12-km resolution, and the moving nest has a 4-km resolution. This test uses VI and MOM6 ocean coupling, but without DA and one-way wave (WW3) coupling turned off. As shown in the diagram below, the workflow now includes tasks atm_init, atm_vi, analysis_merge, ocn_prep and ocn_post.<br/>
+This practical test explores a coupled configuration with VI and DA. Similar to Test 1, this test uses a moving nest. The parent domain has a 12-km resolution, and the moving nest has a 4-km resolution. This test uses VI and MOM6 ocean coupling, but DA is disabled and one-way wave (WW3) coupling turned off. The workflow now includes tasks atm_init, atm_vi, analysis_merge, ocn_prep and ocn_post.<br/>
 
 * atm_init: Interpolates GFS analysis into model grid<br/>
 * atm_vi: Conducting VI<br/>
 * analysis_merge: Merges VI output data into GFS background analysis to prepare the forecast input file<br/>
 * ocn_prep: Preparing RTOFs input data for MOM6<br/>
 * ocn_post: Generates ocean products<br/>
+
+More information on VI can be found [here](https://vlab.noaa.gov/web/osti-modeling/hfip/ncas-m-hafs-summer-colloquium/2024)
 
 #### Checking the cronjob driver
 
