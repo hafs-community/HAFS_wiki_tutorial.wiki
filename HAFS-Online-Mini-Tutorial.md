@@ -116,7 +116,7 @@ The practical tests in this tutorial will guide you to further explore and compr
 
 Hurricane Ida made landfall near Port Fourchon, Louisiana, on August 29, 2021, as a Category 4 hurricane with sustained winds of 150 mph. 
 Ida is one of the costliest Atlantic hurricanes in the United States, having caused at least $75.25 billion (2021 USD) in damages.
-A total of 107 deaths were attributed to Ida, including 87 in the USA and 20 in Venezuela.</br>
+A total of 107 deaths were attributed to Ida, including 87 in the USA and 20 in Venezuela. The tests in this online tutorial will generate a 12-forecast for cycle 20210827 12Z of Hurricane Ida 09L 2021 </br>
 
 
 ![Picture1](https://github.com/user-attachments/assets/78679576-ae94-4b30-994e-fa657812b7ae)***Figure (a)** Best track positions for Hurricane Ida, 26 August–1 September 2021. **(b)** Selected wind observations and best track maximum sustained surface wind speed curve for Hurricane Ida, 26 August–1 September 2021. **(c)** NWS WSR-88D radar reflectivity of Ida making landfall at 1658 UTC 29 August. Courtesy of NWS WFO Lake Charles.  Source: [NHC report](https://www.nhc.noaa.gov/data/tcr/AL092021_Ida.pdf)*
@@ -128,7 +128,7 @@ A total of 107 deaths were attributed to Ida, including 87 in the USA and 20 in 
 
 ### Test 0: Regional standalone 6km resolution storm-focused configuration
 
-This initial test will generate a 12-h forecast for the 20210827 12Z cycle of Hurricane Ida 09L 2021. The test will be conducted using a regional standalone, 6-km resolution storm-focused configuration with the Extended Schmidt Gnomonic (ESG) grid, without a moving nest. The run utilizes GFS (Global Forecast System) 0.25 degree resolution grib2 format input data for atmospheric initial and lateral boundary conditions, and is a cold start run from GFS. The test uses an atmospheric only configuration, with the GFDL MP scheme, and excludes vortex initialization, data assimilation and ocean coupling. This test will use the default workflow, without DA/coupling, which includes the following tasks:<br/>
+This initial test will be conducted using a regional standalone, 6-km resolution storm-focused configuration with the Extended Schmidt Gnomonic (ESG) grid, without a moving nest. The run utilizes GFS (Global Forecast System) 0.25 degree resolution grib2 format input data for atmospheric initial and lateral boundary conditions, and is a cold start run from GFS. The test uses an atmospheric only configuration, with the GFDL MP scheme, and excludes vortex initialization, data assimilation and ocean coupling. This test will use the default workflow, without DA/coupling, which includes the following tasks:<br/>
 
 * launch 
 * atm_prep
@@ -317,7 +317,7 @@ This will show the 12-h forecast results
 
 ### Test 1: Regional storm-focused moving-nesting configuration
 
-The test described in this section is similar to Test 0, which employed a regional standalone 6-km resolution storm-focused configuration. However, this test will use a moving nest. It will generate a 12-h forecast for the 20210827 12Z cycle of Hurricane Ida 09L 2021, using a regional coarse-resolution storm-focused moving-nesting configuration with the ESG grid. This test uses a 12-km resolution parent domain with a 4-km resolution storm-following moving nest. For initial conditions (IC), the test will use the GFS NetCDF format analysis, and the 0.25 degree resolution grib2 format forecast for lateral boundary conditions (LBC). The test is a cold start run from GFS, and vortex initialization or data assimilation will not be used. The test uses an atmospheric-only configuration, with no ocean coupling, and employs the HAFSv2A-like NATL physics suite (with Thompson microphysics). The workflow is similar to the workflow for Test 0, with the addition of the atm_prep_mvnest job.  <br/>
+The test described in this section is similar to Test 0, which employed a regional standalone 6-km resolution storm-focused configuration. However, this test will use a moving nest. It will generate a 12-h forecast using a regional coarse-resolution storm-focused moving-nesting configuration with the ESG grid. This test uses a 12-km resolution parent domain with a 4-km resolution storm-following moving nest. For initial conditions (IC), the test will use the GFS NetCDF format analysis, and the 0.25 degree resolution grib2 format forecast for lateral boundary conditions (LBC). The test is a cold start run from GFS, and vortex initialization or data assimilation will not be used. The test uses an atmospheric-only configuration, with no ocean coupling, and employs the HAFSv2A-like NATL physics suite (with Thompson microphysics). The workflow is similar to the workflow for Test 0, with the addition of the atm_prep_mvnest job.  <br/>
 
 You can find more information about HAFS dynamics and moving nests [here](https://vlab.noaa.gov/web/osti-modeling/hfip/ncas-m-hafs-summer-colloquium/2024)
 
