@@ -12,10 +12,10 @@ To get a MSU-HPC, contact your project's Account Manager to submit an account re
 
 ### 2. MSU Hercules login 
 
-Hercules login nodes are available externally via SSH. 
+Hercules login nodes are available externally via SSH: 
 
 - Linux/Mac users can use the standard ssh client for logging in: ssh -Y username@hercules-login.hpc.msstate.edu
-* Windows users can use one of the well-known clients such as Putty or Windows PowerShell. 
+* Windows users can use one of the well-known clients such as Putty or Windows PowerShell 
 
 ### 3. Setting up proper environment
 
@@ -33,11 +33,11 @@ $ source ~/.bashrc
 
 ## Downloading, building and installing HAFS
 
-This section provides the instructions to obtain the source code from the HAFS Github repository, build and install HAFS, and configure the model to run it. The guidelines provided here to download, build and install HAFS are customized for this tutorial. For more detailed directions on downloading any other branch from the HAFS Github repository, please refer to the [HAFS User's Guide](https://hafs.readthedocs.io/en/latest/index.html)
+This section provides the instructions to obtain the source code from the HAFS Github repository, build and install HAFS, and configure the model to run it. The guidelines provided here to download, build and install HAFS are customized for this tutorial. For more detailed directions on downloading any other branch from the HAFS Github repository, please refer to the [HAFS User's Guide](https://hafs.readthedocs.io/en/latest/index.html).
 
 ### 1. Creating directory 
 
-Before cloning the HAFS repository, you will need to create a directory to copy the source code and run HAFS, to keep the tutorial tests separate from other work. 
+Before cloning the HAFS repository, you will need to create a directory to copy the source code and run HAFS, to keep the tutorial tests separate from other work: 
 
 $ mkdir -p /path-of-hafs-directory/<br/>
 $ cd /path-of-hafs-directory/<br/>
@@ -50,16 +50,16 @@ Once you are in the directory where you want to copy the source code, the next s
 $ git clone <-b BRANCH> --recursive https://github.com/hafs-community/HAFS.git ./
 
 The BRANCH for this tutorial is [feature/hafs-ncas-m](https://github.com/hafs-community/HAFS/tree/feature/hafs-ncas-m)<br/>
-Simply set <-b BRANCH> option to the branch name
+Simply set <-b BRANCH> option to the branch name.
 
 ### 3. Building and installing HAFS
 
-After cloning and checking out the tutorial branch, go to the sorc directory to build and install HAFS<br/>
+After cloning and checking out the tutorial branch, go to the sorc directory to build and install HAFS:<br/>
 
 $ cd /path-of-hafs-directory/sorc<br/>
 $ ./install_hafs.sh > install_hafs.log 2>&1<br/>
 
-This step could take ~30 mins or longer. If you got any errors during this step, look into the '/sorc/logs' directory<br/>
+This step could take ~30 mins or longer. If you got any errors during this step, look into the '/sorc/logs' directory.<br/>
 
 The install_hafs.sh script conducts the following steps:<br/>
 - Run ./build_all.sh to build executables for all HAFS subcomponents and tools
@@ -72,7 +72,7 @@ The install_hafs.sh script conducts the following steps:<br/>
 
 ### 4. Configuring and running HAFS
 
-After successfully installing HAFS, check and edit HAFS system.conf, and ensure that it has the appropriate configuration<br/>
+After successfully installing HAFS, check and edit HAFS system.conf, and ensure that it has the appropriate configuration:<br/>
 
 $ cd /path-of-hafs-directory/parm<br/>
 $ vi system.conf<br/>
@@ -88,14 +88,14 @@ CDNOSCRUB=/work2/noaa/{disk_project}/tutorial/noscrub/{ENV[USER]}/hafstrak<br/>
 CDSCRUB=/work2/noaa/{disk_project}/tutorial/scrub/{ENV[USER]}<br/>
 syndat=/work/noaa/hwrf/noscrub/input/SYNDAT-PLUS<br/>
 
-_Note: This example is based on the EMC hurricane team disk spaces, the user might need to change it depending on the disk spaces they want to use_ <br/>
+_Note: This example uses the EMC hurricane team disk spaces. You may need to modify the settings to suite your disk space preferences. For reference, 'CDSAVE' is for source code packages, 'CDNOSCRUB' for input data and archives, and 'CDSCRUB' for jobs and workflow to run._ <br/>
 
-To run HAFS, change directories and go to the /rocoto directory to modify the workflow driver (e.g. cronjob_hafs.sh). Make sure HOMEhafs is correct<br/>
+To run HAFS, change directories and go to the /rocoto directory to modify the workflow driver (e.g. cronjob_hafs.sh). Make sure HOMEhafs is correct.<br/>
 
 $ cd /path-of-hafs-directory/rocoto<br/>
 $ vi cronjob_hafs.sh <br/>
 
-After modifying the script, you can repeat running the driver periodically, or add it as a cron task to advance the workflow<br/>
+After modifying the script, you can repeat running the driver periodically, or add it as a cron task to advance the workflow.<br/>
 1. Manually:<br/>
    $ ./cronjob_hafs.sh
    
@@ -108,7 +108,6 @@ To set up the cron task you need to login login-node-1. This can be done with th
 $ ssh hercules-login-1<br/>
 
 The practical tests in this tutorial will guide you to further explore and comprehend the steps to run HAFS with specific configurations.  
-
 
 
 ## Online Tutorial Test Cases
