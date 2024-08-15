@@ -307,8 +307,7 @@ $ ls /work2/noaa/hwrf/tutorial/scrub/${USER}/hafs_202405_tutorial_test0/com/2021
 After successfully running HAFS, check forecast job log and results use ncview to view forecast history outputs (atmfhhh.nc,sfcfhhh.nc, e.g.).<br/>
 
 Load the necessary modules:<br/>
-$ module use /path-of-hafs-directory/modulefiles <br/>
-$ module load hafs.hercules <br/>
+$ module load intel-oneapi-compilers/2024.1.0 <br/>
 $ module load ncview <br/>
 $ module list <br/>
 
