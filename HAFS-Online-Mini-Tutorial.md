@@ -139,14 +139,18 @@ A total of 107 deaths were attributed to Ida, including 87 in the USA and 20 in 
 
 This initial test will be conducted using a regional standalone, 6-km resolution storm-focused configuration with the Extended Schmidt Gnomonic (ESG) grid, without a moving nest. The run utilizes GFS (Global Forecast System) 0.25 degree resolution grib2 format input data for atmospheric initial and lateral boundary conditions, and is a cold start run from GFS. The test uses an atmospheric only configuration, with the GFDL MP scheme, and excludes vortex initialization, data assimilation and ocean coupling. This test will use the default workflow, without DA/coupling, which includes the following tasks:<br/>
 
-* launch 
-* atm_prep
-* atm_ic
-* atm_lbc
-* forecast
-* atm_post
-* output 
-* archive 
+```mermaid
+graph LR;
+    launch-->atm_prep;
+    atm_prep-->atm_ic;
+    atm_ic-->atm_lbc;
+    atm_lbc-->forecast;
+    forecast-->atm_post;
+    atm_post-->product;
+    product-->output;
+    output-->archive;
+```
+
 
 You can find detailed information about the HAFS workflow [here](https://vlab.noaa.gov/web/osti-modeling/hfip/ncas-m-hafs-summer-colloquium/2024)
 
