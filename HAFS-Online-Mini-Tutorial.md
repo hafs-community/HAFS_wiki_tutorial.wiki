@@ -125,7 +125,7 @@ The practical tests in this tutorial will guide you to further explore and compr
 
 Hurricane Ida made landfall near Port Fourchon, Louisiana, on August 29, 2021, as a Category 4 hurricane with sustained winds of 150 mph. 
 Ida is one of the costliest Atlantic hurricanes in the United States, having caused at least $75.25 billion (2021 USD) in damages.
-A total of 107 deaths were attributed to Ida, including 87 in the USA and 20 in Venezuela. The tests in this online tutorial will generate a 12-forecast for cycle 20210827 12Z of Hurricane Ida 09L 2021 </br>
+A total of 107 deaths were attributed to Ida, including 87 in the USA and 20 in Venezuela. In this tutorial, you will generate a 12-h forecast for cycle 20210827 12Z of Hurricane Ida 09L 2021, using different HAFS configurations </br>
 
 
 ![Picture1](https://github.com/user-attachments/assets/78679576-ae94-4b30-994e-fa657812b7ae)***Figure (a)** Best track positions for Hurricane Ida, 26 August–1 September 2021. **(b)** Selected wind observations and best track maximum sustained surface wind speed curve for Hurricane Ida, 26 August–1 September 2021. **(c)** NWS WSR-88D radar reflectivity of Ida making landfall at 1658 UTC 29 August. Courtesy of NWS WFO Lake Charles.  Source: [NHC report](https://www.nhc.noaa.gov/data/tcr/AL092021_Ida.pdf)*
