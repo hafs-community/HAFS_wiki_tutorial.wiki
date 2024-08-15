@@ -525,7 +525,9 @@ It can also be run from the HAFS graphics package, using the following drivers i
 * jobhafsatmos_orion.sh <br/>
 * jobhafsocean_orion.sh <br/>
 
-These drivers are platform dependent, and not yet set up for Hercules. 
+_Note: Before running the scripts it is necessary to make some modifications and to load graphics.run.hercules module_
+
+These drivers are platform dependent
 
 Lastly, you can run the Python scripts manually. 
 
