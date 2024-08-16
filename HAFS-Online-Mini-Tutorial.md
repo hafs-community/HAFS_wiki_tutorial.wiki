@@ -518,7 +518,8 @@ The graphics that can be generated include:
 * Ocean - To plot sea surface temperature, sea surface salinity, ocean heat content <br/>
 
 
-HAFS graphics can be run as part of the HAFS workflow. To do so, turn on emcgraphics by adding config.run_emcgraphics=yes into the cronjob driver <br/>
+HAFS graphics can be run as part of the HAFS workflow. To do so, turn on emcgraphics by adding config.run_emcgraphics=yes into the cronjob driver, for example: 
+> ./run_hafs.py ${opts} 2021082712 09L HISTORY ${confopts} **config.run_emcgraphics=yes** <br/>
 
 It can also be run from the HAFS graphics package, using the following drivers in _/path-of-hafs-directory/hafs_graphics/run_: 
 * jobhafsATCF.sh <br/>
