@@ -8,18 +8,18 @@ The examples in this tutorial are tailored be run on the Mississippi State Unive
  
 ### 1. MSU account to access to MSU-HPC
 
-To get a MSU-HPC, contact your project's Account Manager to submit an account request. Once the account is fully set up, you can login to MSU-HPC. To login to Orion or Hercules via SSH, you will have to use your MSU account username, MSU password, and Duo two-factor authentication. 
+To get a MSU-HPC, contact your project's Account Manager to submit an account request. Once the account is fully set up, you can log in to MSU-HPC. To log in to Orion or Hercules via SSH, you will have to use your MSU account username, MSU password, and Duo two-factor authentication. 
 
-### 2. MSU Hercules login 
+### 2. MSU login 
 
-Hercules login nodes are available externally via SSH: 
+Hercules/Orion login nodes are available externally via SSH: 
 
-- Linux/Mac users can use the standard ssh client for logging in: ssh -Y username@hercules-login.hpc.msstate.edu
+- Linux/Mac users can use the standard ssh client for logging in: ssh -Y username@hercules-login.hpc.msstate.edu or ssh -Y username@orion-login.hpc.msstate.edu
 * Windows users can use one of the well-known clients such as Putty or Windows PowerShell 
 
 ### 3. Setting up proper environment
 
-After logging into Hercules, the next step is to set up the proper shell environment. To do so, you can edit ~/.bashrc and source ~/.bashrc<br/>
+After logging into Hercules/Orion, the next step is to set up the proper shell environment. To do so, you can edit ~/.bashrc and source ~/.bashrc<br/>
 
 **Edit .bashrc and add the following:**<br/>
 
@@ -118,6 +118,32 @@ $ ssh hercules-login-1<br/>
 
 The practical tests in this tutorial will guide you to further explore and comprehend the steps to run HAFS with specific configurations.  
 
+### 5. Input Data
+
+Users will need the datasets listed below as input to HAFS system:
+- TCVital file for TC initial position and intensity info
+- GFS gridded and data for HAFS initialization
+- RTOFS data for ocean model initialization
+- GDAS forecast output files at 003, 006, 009 forecast hours in NETCDF format if GSI is turned on
+- EnKF 80 ensemble member forecasts at 3, 6, 9 hours if GSI is turned on
+- Observational data in prepBUFR format if GSI is turned on
+
+Users need to stage input datasets on disk to work on the tutorial. A case from Hurricane Ida (2021), initialized on August 27, 2021, 12 UTC, is used for this online tutorial and the necessary input datasets are available on Orion/Hercules supercomputer. PLEASE DO NOT COPY to your working directory. The tutorial will provide instructions on how to configure the input data location on disk.
+
+These datasets must be stored following a specific directory structure in a disk accessible by the HAFS scripts. This directory structure is listed below:
+
+- SYNDAT-PLUS/ --> Contains TC Vitals 
+- gfs.{YYYYMMDD}/{HH}/atmos --> GFS initial and forecast times files in netcdf/grib2 format (0h) and grib2 format 6-129 h 
+- rtofs.{YYYYMMDD}/  --> RTOFS initial and forecast times files<br/>  
+- gdas.{YYYYMMDD}/{HH}/atmos/ --> Previous 6 h GDAS 3-, 6- and 9 h forecast<br/>
+- enkfgdas.{YYYYMMDD}/{HH}/atmos/mem{ENS}/ --> Previous 6 h GDAS 3-, 6- and 9 h forecast, ENS=001,002, ... 080<br/>
+
+The default input locations are specified in ./parm/sysmte.conf:
+- syndat=/work/noaa/hwrf/noscrub/input/SYNDAT-PLUS<br/>
+- COMgfs/work/noaa/hwrf/noscrub/hafs-input/COMGFSv16<br/>
+- COMrtofs=/work/noaa/hwrf/noscrub/hafs-input/COMRTOFSv2<br/>  
+
+Users need to change these directories if they provide their own input files.
 
 ## Online Tutorial Test Cases
 
