@@ -51,7 +51,8 @@ $ git clone <-b BRANCH> --recursive https://github.com/hafs-community/HAFS.git .
 
 The BRANCH for this tutorial is [feature/hafs-ncas-m](https://github.com/hafs-community/HAFS/tree/feature/hafs-ncas-m).<br/>
 Simply set <-b BRANCH> option to the branch name. <br/>
-For example: _$ git clone -b feature/hafs-ncas-m --recursive https://github.com/hafs-community/HAFS.git ./_
+For example: _$ git clone -b feature/hafs-ncas-m --recursive https://github.com/hafs-community/HAFS.git ./_ <br/>
+More information about the HFIP NCAS-M HAFS Summer Colloquium are available from the [HFIP webpage](https://vlab.noaa.gov/web/osti-modeling/hfip/ncas-m-hafs-summer-colloquium/2024). <br/>
 
 ### 3. Building and installing HAFS
 
@@ -177,7 +178,8 @@ graph LR;
 ```
 
 
-You can find detailed information about the HAFS workflow [here](https://vlab.noaa.gov/web/osti-modeling/hfip/ncas-m-hafs-summer-colloquium/2024).
+You can find detailed information about the HAFS workflow [here](https://vlab.noaa.gov/documents/17693964/37831891/Bin_Liu_and_Zhan_Zhang_1_HAFS_repository_and_workflow.pdf) and practical session [here](https://vlab.noaa.gov/documents/17693964/37831891/Bin_Liu_and_Zhan_Zhang_1_Practical_session_download_build_install_and_r.pdf). <br/>
+[](https://vlab.noaa.gov/web/osti-modeling/hfip/ncas-m-hafs-summer-colloquium/2024)
 
 #### Checking the cronjob driver
 
@@ -356,7 +358,8 @@ This will show the 12-h forecast results.
 
 The test described in this section is similar to Test 0, but using a moving nest. This test uses a 12-km resolution parent domain with a 4-km resolution storm-following moving nest. For initial conditions (IC), the test will use the GFS NetCDF format analysis, and the 0.25 degree resolution grib2 format forecast for lateral boundary conditions (LBC). The test is a cold start run from GFS, and vortex initialization or data assimilation will not be used. The test uses an atmospheric-only configuration, with no ocean coupling, and employs the HAFSv2A-like NATL physics suite (with Thompson microphysics). The workflow is similar to the workflow for Test 0, with the addition of the atm_prep_mvnest job.  <br/>
 
-You can find more information about HAFS dynamics and moving nests [here](https://vlab.noaa.gov/web/osti-modeling/hfip/ncas-m-hafs-summer-colloquium/2024).
+You can find more information about HAFS dynamics and moving nests [here](https://vlab.noaa.gov/documents/17693964/37831891/William_Ramstrom_2_HASF_dynamics_and_nesting.pdf) and practical session [here](https://vlab.noaa.gov/documents/17693964/37831891/Bin_Liu_and_Zhan_Zhang_1_Practical_session_download_build_install_and_r.pdf). <br/>
+[](https://vlab.noaa.gov/web/osti-modeling/hfip/ncas-m-hafs-summer-colloquium/2024)
 
 #### Checking the cronjob driver
 
@@ -394,7 +397,8 @@ The cronjob driver should also have submitted the launch or other jobs/tasks, in
 
 This test is similar to Test 1, using the same configuration and initial conditions, but with HFSB-like physics. 
 
-More information about HAFS physics can be found [here](https://vlab.noaa.gov/web/osti-modeling/hfip/ncas-m-hafs-summer-colloquium/2024).
+More information about HAFS physics can be found [here](https://vlab.noaa.gov/documents/17693964/37831891/Weiguo_Wang_and_Andrew_Hazelton_2_HAFS_physics.pdf) and practical session [here](https://vlab.noaa.gov/documents/17693964/37831891/Andrew_Hazelton_Weiguo_Wang_Zhan_Zhang_2_Practical_session_uncoupled_configuration_with_al.pdf). <br/>
+[](https://vlab.noaa.gov/web/osti-modeling/hfip/ncas-m-hafs-summer-colloquium/2024).
 
 
 
@@ -467,7 +471,8 @@ This practical test explores a coupled configuration with VI and DA. Similar to 
 * ocn_prep: Prepares RTOFs input data for MOM6<br/>
 * ocn_post: Generates ocean products<br/>
 
-More information on VI can be found [here](https://vlab.noaa.gov/web/osti-modeling/hfip/ncas-m-hafs-summer-colloquium/2024).
+More information on VI can be found [here](https://vlab.noaa.gov/documents/17693964/37831891/JungHoon_Shin_and_Chuan-Kai_Wang_2_HAFS_vortex_initialization.pdf) and practical session [here](https://vlab.noaa.gov/documents/17693964/37831891/JungHoon_Shin_Maria_Aristizabal_Bin_Liu_2_Practical_session_coupled_configuration_with_VI_a.pdf). <br/>
+[](https://vlab.noaa.gov/web/osti-modeling/hfip/ncas-m-hafs-summer-colloquium/2024)
 
 #### Checking the cronjob driver
 
@@ -518,7 +523,7 @@ The cronjob driver of Test 3, contains a section that allows to run the test usi
 2. Review configuration file ../parm/tutorial/hafs_tutorial_test3a.conf<br/>
 3. Run the cronjob driver<br/>
 
-Now, on top of Test 3, data assimilation through GSI is further turned on.<br/>
+Now, on top of Test 3, data assimilation through GSI is further turned on. More information on DA with application to HAFS can be found [here](https://vlab.noaa.gov/documents/17693964/37831891/Jason_Sippel_and_Yonghui_Weng_1_Overview_on_Hurricane_DA.pdf) and practical session [here](https://vlab.noaa.gov/documents/17693964/37831891/JungHoon_Shin_Maria_Aristizabal_Bin_Liu_2_Practical_session_coupled_configuration_with_VI_a.pdf) <br/>
 
 The workflow will look as following:<br/>
 ![Picture11](https://github.com/user-attachments/assets/9a7e3b88-22c2-4fad-92f9-2348e73741e7)
@@ -526,7 +531,9 @@ The workflow will look as following:<br/>
 
 ## HAFS Graphics 
 
-HAFS graphics are run for every storm and forecast cycle. For active storms, graphics are available for both operational [HFSA](https://www.emc.ncep.noaa.gov/hurricane/HFSA/) and [HFSB](https://www.emc.ncep.noaa.gov/hurricane/HFSB/).<br/> 
+HAFS graphics are run for every storm and forecast cycle. For active storms, graphics are available for both operational [HFSA](https://www.emc.ncep.noaa.gov/hurricane/HFSA/) and [HFSB](https://www.emc.ncep.noaa.gov/hurricane/HFSB/).<br/>
+
+You can find more detailed information [here](https://vlab.noaa.gov/documents/17693964/37831891/Lin_Zhu_and_Maria_Aristizabal_3_HAFS_verification_evaluation_and_graphics.pdf). <br/>
 
 The python scripts used to generate the graphs are located in the following Github repository:<br/>
 https://github.com/hafs-community/hafs_graphics<br/>
