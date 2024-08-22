@@ -52,7 +52,7 @@ $ git clone <-b BRANCH> --recursive https://github.com/hafs-community/HAFS.git .
 The BRANCH for this tutorial is [feature/hafs-ncas-m](https://github.com/hafs-community/HAFS/tree/feature/hafs-ncas-m).<br/>
 Simply set <-b BRANCH> option to the branch name. <br/>
 For example: _$ git clone -b feature/hafs-ncas-m --recursive https://github.com/hafs-community/HAFS.git ./_ <br/>
-More information about the HFIP NCAS-M HAFS Summer Colloquium are available from the [HFIP webpage](https://vlab.noaa.gov/web/osti-modeling/hfip/ncas-m-hafs-summer-colloquium/2024). <br/>
+This HAFS online mini tutorial is based on the HFIP NCAS-M HAFS Summer Colloquium. More information about the HFIP NCAS-M HAFS Summer Colloquium are available from the [HFIP webpage](https://vlab.noaa.gov/web/osti-modeling/hfip/ncas-m-hafs-summer-colloquium/2024). <br/>
 
 ### 3. Building and installing HAFS
 
