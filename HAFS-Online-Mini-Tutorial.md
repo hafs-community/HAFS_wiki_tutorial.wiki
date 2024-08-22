@@ -531,9 +531,7 @@ The workflow will look as following:<br/>
 
 ## HAFS Graphics 
 
-HAFS graphics are run for every storm and forecast cycle. For active storms, graphics are available for both operational [HFSA](https://www.emc.ncep.noaa.gov/hurricane/HFSA/) and [HFSB](https://www.emc.ncep.noaa.gov/hurricane/HFSB/).<br/>
-
-You can find more detailed information [here](https://vlab.noaa.gov/documents/17693964/37831891/Lin_Zhu_and_Maria_Aristizabal_3_HAFS_verification_evaluation_and_graphics.pdf). <br/>
+HAFS graphics are run for every storm and forecast cycle. For active storms, graphics are available for both operational [HFSA](https://www.emc.ncep.noaa.gov/hurricane/HFSA/) and [HFSB](https://www.emc.ncep.noaa.gov/hurricane/HFSB/). You can find more detailed information about HAFS graphics [here](https://vlab.noaa.gov/documents/17693964/37831891/Lin_Zhu_and_Maria_Aristizabal_3_HAFS_verification_evaluation_and_graphics.pdf). <br/>
 
 The python scripts used to generate the graphs are located in the following Github repository:<br/>
 https://github.com/hafs-community/hafs_graphics<br/>
