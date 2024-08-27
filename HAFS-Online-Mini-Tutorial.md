@@ -177,6 +177,7 @@ graph LR;
     atm_post-->product;
     product-->output;
     output-->archive;
+    archive-->launch;
 ```
 
 
@@ -360,6 +361,20 @@ This will show the 12-h forecast results.
 
 The test described in this section is similar to Test 0, but using a moving nest. This test uses a 12-km resolution parent domain with a 4-km resolution storm-following moving nest. For initial conditions (IC), the test will use the GFS NetCDF format analysis, and the 0.25 degree resolution grib2 format forecast for lateral boundary conditions (LBC). The test is a cold start run from GFS, and vortex initialization or data assimilation will not be used. The test uses an atmospheric-only configuration, with no ocean coupling, and employs the HAFSv2A-like NATL physics suite (with Thompson microphysics). The workflow is similar to the workflow for Test 0, with the addition of the atm_prep_mvnest job.  <br/>
 
+```mermaid
+graph LR;
+    launch-->A["atm_prep(_mvnest)"];
+    A["atm_prep(_mvnest)"] -->atm_ic;
+    atm_ic-->atm_lbc;
+    atm_lbc-->forecast;
+    forecast-->atm_post;
+    atm_post-->product;
+    product-->output;
+    output-->archive;
+    archive-->launch;
+```
+
+
 You can find more information about HAFS dynamics and moving nests [here](https://vlab.noaa.gov/documents/17693964/37831891/William_Ramstrom_2_HASF_dynamics_and_nesting.pdf) and the practical session [here](https://vlab.noaa.gov/documents/17693964/37831891/Bin_Liu_and_Zhan_Zhang_1_Practical_session_download_build_install_and_r.pdf). <br/>
 
 #### Checking the cronjob driver
@@ -397,6 +412,19 @@ The cronjob driver should also have submitted the launch or other jobs/tasks, in
 ### Test 2: Regional storm-focused moving-nesting configuration with HFSB-like physics
 
 This test is similar to Test 1, using the same configuration and initial conditions, but with HFSB-like physics. 
+
+```mermaid
+graph LR;
+    launch-->A["atm_prep(_mvnest)"];
+    A["atm_prep(_mvnest)"] -->atm_ic;
+    atm_ic-->atm_lbc;
+    atm_lbc-->forecast;
+    forecast-->atm_post;
+    atm_post-->product;
+    product-->output;
+    output-->archive;
+    archive-->launch;
+```
 
 More information about HAFS physics can be found [here](https://vlab.noaa.gov/documents/17693964/37831891/Weiguo_Wang_and_Andrew_Hazelton_2_HAFS_physics.pdf) and the practical session [here](https://vlab.noaa.gov/documents/17693964/37831891/Andrew_Hazelton_Weiguo_Wang_Zhan_Zhang_2_Practical_session_uncoupled_configuration_with_al.pdf). <br/>
 
@@ -463,6 +491,22 @@ $ vi input.nml.tmp <br/>
 ### Test 3: Vortex initialization/Data assimilation (VI/DA) and MOM6 coupling configuration
 
 This practical test explores a coupled configuration with VI and DA. Similar to Test 1, this test uses a moving nest. The parent domain has a 12-km resolution, and the moving nest has a 4-km resolution. This test uses VI and MOM6 ocean coupling, but DA is disabled and one-way wave (WW3) coupling turned off. The workflow now includes tasks atm_init, atm_vi, analysis_merge, ocn_prep and ocn_post.<br/>
+
+```mermaid
+graph LR;
+    launch-->A["atm_prep(_mvnest)"];
+    A["atm_prep(_mvnest)"] -->atm_ic & ocn_prep;
+    atm_ic-->atm_lbc;
+    atm_lbc-->atm_init;
+    atm_init-->atm_vi;
+    atm_vi-->analysis_merge;
+    analysis_merge & ocn_prep-->forecast;
+    forecast-->atm_post & ocn_post;
+    atm_post-->product;
+    product & ocn_post-->output;
+    output-->archive;
+    archive-->launch;
+```
 
 * atm_init: Interpolates GFS analysis into model grid<br/>
 * atm_vi: Conducts VI<br/>
