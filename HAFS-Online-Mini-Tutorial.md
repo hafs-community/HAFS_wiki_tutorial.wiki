@@ -390,7 +390,7 @@ Before running the cronjob driver, we are going to review the configuration of t
 
 
 ![Picture8](https://github.com/user-attachments/assets/3508d845-4a66-4a8c-a204-70edbd60a62c)
-![Picture9](https://github.com/user-attachments/assets/10492434-2caf-4c36-993b-5b2a9bbba472)
+![Pictures/Picture9_1.png]
 
 
 #### Running the cronjob driver 
