@@ -565,7 +565,7 @@ The cronjob driver of Test 3, contains a section that allows to run the test usi
 2. Review configuration file ../parm/tutorial/hafs_tutorial_test3a.conf<br/>
 3. Run the cronjob driver<br/>
 
-Now, on top of Test 3, data assimilation through GSI is further turned on. More information on DA with application to HAFS can be found [here](https://vlab.noaa.gov/documents/17693964/37831891/Jason_Sippel_and_Yonghui_Weng_1_Overview_on_Hurricane_DA.pdf) and the practical session [here](https://vlab.noaa.gov/documents/17693964/37831891/JungHoon_Shin_Maria_Aristizabal_Bin_Liu_2_Practical_session_coupled_configuration_with_VI_a.pdf) <br/>
+Now, on top of Test 3, data assimilation through GSI is further turned on. More information on DA with application to HAFS can be found [here](https://vlab.noaa.gov/documents/17693964/37831891/Jason_Sippel_and_Yonghui_Weng_1_Overview_on_Hurricane_DA.pdf) and the practical session [here](https://vlab.noaa.gov/documents/17693964/37831891/JungHoon_Shin_Maria_Aristizabal_Bin_Liu_2_Practical_session_coupled_configuration_with_VI_a.pdf). <br/>
 
 The workflow will look as following:<br/>
 ![Picture11](https://github.com/user-attachments/assets/9a7e3b88-22c2-4fad-92f9-2348e73741e7)
