@@ -206,30 +206,11 @@ As shown in the example above, the cronjob driver establishes the cycle and stor
 
 Before running the cronjob driver, review the configuration of the run, to make sure it matches the intended configuration. To do so, change into the parm directory and check the configuration file defined in the cronjob driver _hafs_regional_atm.conf_.<br/>
 
-> [config]<br/>
-> run_atm_mvnest=no<br/>
-> run_wave=no<br/>
-> run_ocean=no<br/>
-> ocean_model=hycom <br/>
-> run_atm_init=no <br/>
-> run_atm_init_fgat=no <br/>
-> run_atm_init_ens=no <br/>
-> run_atm_merge=no <br/>
-> run_atm_merge_fgat=no <br/>
-> run_atm_merge_ens=no <br/>
-> run_atm_vi=no <br/>
-> run_atm_vi_fgat=no <br/>
-> run_atm_vi_ens=no <br/> 
-> run_gsi=no <br/>
-> gsi_d01=no <br/>
-> gsi_d02=no <br/>
-> run_analysis_merge=no <br/> 
-> run_analysis_merge_ens=no <br/>
-> run_fgat=no<br/> 
-> run_envar=no <br/> 
-> run_ensda=no<br/> 
-> run_enkf=no<br/>
-> ictype=gfsgrib2ab_0p25<br/>
+
+>| [config]             | [grid]               |
+>|----------------------|----------------------|
+>| run_atn_mvnes=no <br> run_wave=no<br>run_ocean=no <br> ocean_model=hycom <br> run_atm_init=no <br> run_atm_init_fgat=no <br> run_atm_init_ens=no <br> run_atm_merge=no <br> run_atm_merge_fgat=no <br> run_atm_merge_ens=no <br> run_atm_vi=no <br> run_atm_vi_fgat=no <br> run_atm_vi_ens=no <br> run_gsi=no <br> gsi_d01=no <br> gsi_d02=no <br> run_analysis_merge=no <br> run_analysis_merge_ens=no <br> run_fgat=no <br> run_envar=no <br> run_ensda=no <br> run_enkf=no <br> ictype=gfsgrib2ab_0p25|CASE=C512 <br> gtype=regional <br> gridfixdir=/let/hafs_grid/generate/grid <br> stretch_fac=1.0001 <br>target_lon={domlon}<br> target_lat={domlat} <br> nest_grids=1 <br> parent_grid_num=1 <br> parent_tile = 6 <br> refine_ratio=3 <br> istart_nest=33 <br> jstart_nest =153 <br> iend_nest=992 <br> jend_nest=872 <br> regional_esg=yes <br> idim_nest=1440 <br> jdim_nest=1080 <br> delx_nest=0.03 <br> dely_nest=0.03 <br> halop2=5 <br> pazi=-180 <br><br>|
+
 
 
 #### Running the cronjob driver 
