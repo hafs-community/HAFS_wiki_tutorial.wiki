@@ -206,8 +206,30 @@ As shown in the example above, the cronjob driver establishes the cycle and stor
 
 Before running the cronjob driver, review the configuration of the run, to make sure it matches the intended configuration. To do so, change into the parm directory and check the configuration file defined in the cronjob driver _hafs_regional_atm.conf_.<br/>
 
-![](https://github.com/nriveratorres-NOAA/hafs_wiki_test/blob/main/test0_configuration_1.png)
-![](https://github.com/nriveratorres-NOAA/hafs_wiki_test/blob/main/test0_configuration_2.png)
+> [config]<br/>
+> run_atm_mvnest=no<br/>
+> run_wave=no<br/>
+> run_ocean=no<br/>
+> ocean_model=hycom <br/>
+> run_atm_init=no <br/>
+> run_atm_init_fgat=no <br/>
+> run_atm_init_ens=no <br/>
+> run_atm_merge=no <br/>
+> run_atm_merge_fgat=no <br/>
+> run_atm_merge_ens=no <br/>
+> run_atm_vi=no <br/>
+> run_atm_vi_fgat=no <br/>
+> run_atm_vi_ens=no <br/> 
+> run_gsi=no <br/>
+> gsi_d01=no <br/>
+> gsi_d02=no <br/>
+> run_analysis_merge=no <br/> 
+> run_analysis_merge_ens=no <br/>
+> run_fgat=no<br/> 
+> run_envar=no <br/> 
+> run_ensda=no<br/> 
+> run_enkf=no<br/>
+> ictype=gfsgrib2ab_0p25<br/>
 
 
 #### Running the cronjob driver 
