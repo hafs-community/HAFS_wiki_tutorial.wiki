@@ -232,13 +232,10 @@ To check the rocoto workflow related files, after running the driver, use the fo
 $ ls -1 hafs-hafs_202405_tutorial_test0-09L-2021082712*
 
 The following files should be generated:
-
-
-
-
-![Picture4](https://github.com/user-attachments/assets/227a1cb8-f51e-4120-b027-751d5d93fb35)
-
-
+>hafs-hafs_202405_tutorial_test0-09L-2021082712.db <br/>
+hafs-hafs_202405_tutorial_test0-09L-2021082712.db.bak <br/>
+hafs-hafs_202405_tutorial_test0-09L-2021082712.xml <br/>
+hafs-hafs_202405_tutorial_test0-09L-2021082712_lock.db <br/>
 
 
 
