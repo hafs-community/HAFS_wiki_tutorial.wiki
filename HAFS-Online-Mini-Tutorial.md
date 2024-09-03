@@ -170,9 +170,8 @@ This initial test will be conducted using a regional standalone, 6-km resolution
 ```mermaid
 graph LR;
     launch-->atm_prep;
-    atm_prep-->atm_ic;
-    atm_ic-->atm_lbc;
-    atm_lbc-->forecast;
+    atm_prep-->atm_ic & atm_lbc;
+    atm_ic & atm_lbc-->forecast;
     forecast-->atm_post;
     atm_post-->product;
     product-->output;
@@ -364,9 +363,8 @@ The test described in this section is similar to Test 0, but using a moving nest
 ```mermaid
 graph LR;
     launch-->A["atm_prep(_mvnest)"];
-    A["atm_prep(_mvnest)"] -->atm_ic;
-    atm_ic-->atm_lbc;
-    atm_lbc-->forecast;
+    A["atm_prep(_mvnest)"] -->atm_ic & atm_lbc;
+    atm_ic & atm_lbc-->forecast;
     forecast-->atm_post;
     atm_post-->product;
     product-->output;
@@ -432,19 +430,6 @@ The cronjob driver should also have submitted the launch or other jobs/tasks, in
 ### Test 2: Regional storm-focused moving-nesting configuration with HFSB-like physics
 
 This test is similar to Test 1, using the same configuration and initial conditions, but with HFSB-like physics. 
-
-```mermaid
-graph LR;
-    launch-->A["atm_prep(_mvnest)"];
-    A["atm_prep(_mvnest)"] -->atm_ic;
-    atm_ic-->atm_lbc;
-    atm_lbc-->forecast;
-    forecast-->atm_post;
-    atm_post-->product;
-    product-->output;
-    output-->archive;
-    archive-->launch;
-```
 
 More information about HAFS physics can be found [here](https://vlab.noaa.gov/documents/17693964/37831891/Weiguo_Wang_and_Andrew_Hazelton_2_HAFS_physics.pdf) and the practical session [here](https://vlab.noaa.gov/documents/17693964/37831891/Andrew_Hazelton_Weiguo_Wang_Zhan_Zhang_2_Practical_session_uncoupled_configuration_with_al.pdf). <br/>
 
@@ -515,15 +500,13 @@ This practical test explores a coupled configuration with VI and DA. Similar to 
 ```mermaid
 graph LR;
     launch-->A["atm_prep(_mvnest)"];
-    A["atm_prep(_mvnest)"] -->atm_ic & ocn_prep;
-    atm_ic-->atm_lbc;
-    atm_lbc-->atm_init;
+    A["atm_prep(_mvnest)"] -->atm_ic & atm_lbc & ocn_prep;
+    atm_ic & atm_lbc-->atm_init;
     atm_init-->atm_vi;
     atm_vi-->analysis_merge;
     analysis_merge & ocn_prep-->forecast;
-    forecast-->atm_post & ocn_post;
-    atm_post-->product;
-    product & ocn_post-->output;
+    forecast-->atm_post & ocn_post & product;
+    atm_post & product & ocn_post-->output;
     output-->archive;
     archive-->launch;
 ```
