@@ -390,8 +390,8 @@ Before running the cronjob driver, we are going to review the configuration of t
 |----------------------|-----------------------------|------------|
 |CASE=C512 <br> LEVS=82 <br> gtype=regional  <br> stretch_fac=1.0001  <br> target_lon={domlon}  <br> target_lat={domlat}  <br> nest_grids=2 <br> parent_grid_num=1,2 <br> parent_tile=6,7 <br> refine_ratio=3,3 <br><br> istart_nest=313,-999 <br> jstart_nest=313,-999 <br> iend_nest=712,-999 <br> jend_nest=712,-999 <br><br> regional_esg_yes <br> idim_nest=600,300 <br> jdim_nest=600,300 <br> delx_nest=0.06,0.02 <br> dely_nest=0.06,0.02|CASE_mvnest1res=C512 <br> LEVS_mvnest1res={grid/LEVS} <br> gtype_mvnest1res={grid/gtype} <br> stretch_fac_mvnest1res={grid/stretch_fac} <br> target_lon_mvnest1res={grid/target_lon} <br> target_lat_mvnest1res={grid/target_lat} <br> nest_grids_mvnest1rest=1 <br> parent_grid_num_mvnest1res=1 <br> parent_tile_mvnest1res=6 <br> refine_ratio_mvnest1res=9 <br> istart_nest_mvnest1res313 <br> jstart_nest_mvnest1res=313 <br> iend_nest_mvnest1res=712 <br> jend_nest_mvnest1res=712 <br> regional_esg_mvnest1res={grid/regional_esg} <br> idim_nest_mvnest1res=1800 <br> jdim_nest_mvnest1res=1800 <br> delx_nest_mvnest1res=0.02 <br> dely_nest_mvnest1res=0.02|all_tasks=540 <br> atm_tasks=540 <br> ocn_tasks=60 <br> wav_tasks=60 <br><br> dt_atmos=90 <br> npx=601,301 <br> npy=601,301 <br> k_split=2,4 <br> n_split=5,6 <br> layoutx=12,12 <br> layouty=20,20 <br> ntrack=0,4 <br><br> cpp_suite_regional=FV3_HAFS_v1_thompson <br> ccpp_suite_glob=FV3_HAFS_v1_thompson <br> ccpp_suite_nest=FV3_HAFS_v1_thompson <br> nstf_n1=2 <br> nstf_n2=0 <br> nstf_n3=0 <br> nstf_n4=0 <br> nstf_n5=0|
 
->_Note:_<br/>
-Start/end index of the regional/nested domain on the tile's super grid:<br/>
+_Note:_<br/>
+>Start/end index of the regional/nested domain on the tile's super grid:<br/>
 istart_nest=CRES-(idim_nest/refine_ratio)+1<br/>
 iend_nest=CRES+(idim_nest/refine_ratio)+1<br/>
 jstart_nest=CRES-(jdim_nest/refine_ratio+1)<br/>
