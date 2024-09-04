@@ -54,7 +54,7 @@ Simply set <-b BRANCH> option to the branch name. <br/>
 
 For example: _$ git clone -b feature/hafs-ncas-m --recursive https://github.com/hafs-community/HAFS.git ./_ <br/>
 
-This HAFS online mini tutorial is based on the HFIP NCAS-M HAFS Summer Colloquium. More information about the HFIP NCAS-M HAFS Summer Colloquium are available from the [HFIP webpage](https://vlab.noaa.gov/web/osti-modeling/hfip/ncas-m-hafs-summer-colloquium/2024). <br/>
+This HAFS online mini tutorial is based on the HFIP NCAS-M HAFS Summer Colloquium. More information about the HFIP NCAS-M HAFS Summer Colloquium can be found on the [HFIP webpage](https://vlab.noaa.gov/web/osti-modeling/hfip/ncas-m-hafs-summer-colloquium/2024). <br/>
 
 ### 3. Building and installing HAFS
 
@@ -119,7 +119,6 @@ After modifying the script, you can repeat running the driver periodically, or a
 To set up the cron task you need to login login-node-1. This can be done with the following command:<br/>
 $ ssh hercules-login-1<br/>
 
-The practical tests in this tutorial will guide you to further explore and comprehend the steps to run HAFS with specific configurations.  
 
 ### 5. Input Data
 
@@ -208,8 +207,15 @@ Before running the cronjob driver, review the configuration of the run, to make 
 
 | [config]             | [grid]               | [forecast] | # GFDL MP related options |
 |----------------------|----------------------|------------|---------------------------|
-|run_atn_mvnes=no <br> run_wave=no<br>run_ocean=no <br> ocean_model=hycom <br> run_atm_init=no <br> run_atm_init_fgat=no <br> run_atm_init_ens=no <br> run_atm_merge=no <br> run_atm_merge_fgat=no <br> run_atm_merge_ens=no <br> run_atm_vi=no <br> run_atm_vi_fgat=no <br> run_atm_vi_ens=no <br> run_gsi=no <br> gsi_d01=no <br> gsi_d02=no <br> run_analysis_merge=no <br> run_analysis_merge_ens=no <br> run_fgat=no <br> run_envar=no <br> run_ensda=no <br> run_enkf=no <br> ictype=gfsgrib2ab_0p25|CASE=C512 <br> gtype=regional <br> gridfixdir=/let/hafs_grid/generate/grid <br> stretch_fac=1.0001 <br>target_lon={domlon}<br> target_lat={domlat} <br> nest_grids=1 <br> parent_grid_num=1 <br> parent_tile = 6 <br> refine_ratio=3 <br> istart_nest=33 <br> jstart_nest =153 <br> iend_nest=992 <br> jend_nest=872 <br> regional_esg=yes <br> idim_nest=1440 <br> jdim_nest=1080 <br> delx_nest=0.03 <br> dely_nest=0.03 <br> halop2=5 <br> pazi=-180 <br><br>|all_tasks=720 <br> atm_tasks=720 <br> ocn_tasks=60 <br> wav_tasks=60 <br><br> dt_atmos=90 <br> k_split=2 <br> n_split <br> layoutx=30 <br> layouty=20 <br> npx=1441 <br> npy=1081 <br><br> is_moving_nest=.false. <br> ccpp_suite_regional=FV3_HAFS_v1_gfdlmp_tedmf <br> ccpp_suite_glob=FV3_HAFS_v1_gfdlmp_tedmf <br> ccpp_suite_nest=FV3_HAFS_v1_gfdlmp_tedmf <br> nstf_n1=2 <br> nstf_n2=1 <br> nstf_n3=0 <br> nstf_n4=0 <br> nstf_n5=0|imp_physics=11 <br> iovr=1 <br> dt_inner=45 <br> dnats=1 <br> do_sat_adj=.true. <br> lgfdlmprad=.true. <br><br> restart_interval="240" <br><br> quilting=.true. <br> write_groups=2 <br> write_tasks_per_group=60 <br><br> output_grid=regional_latlon <br> output_grid_cen_lon={domlon} <br> output_grid_cen_lat={domlat} <br> output_grid_lon_span=109.5 <br> output_grid_lat_span=81.6 <br> output_grid_dlon=0.06 <br> output_grid_dlat=0.6|
+|run_atm_mvnest=no <br> run_wave=no<br>run_ocean=no <br> ocean_model=hycom <br><br> run_atm_init=no <br> run_atm_init_fgat=no <br> run_atm_init_ens=no <br> run_atm_merge=no <br> run_atm_merge_fgat=no <br> run_atm_merge_ens=no <br> run_atm_vi=no <br> run_atm_vi_fgat=no <br> run_atm_vi_ens=no <br> run_gsi=no <br> gsi_d01=no <br> gsi_d02=no <br> run_analysis_merge=no <br> run_analysis_merge_ens=no <br> run_fgat=no <br> run_envar=no <br> run_ensda=no <br> run_enkf=no <br><br> ictype=gfsgrib2ab_0p25|CASE=C512 <br> gtype=regional <br> gridfixdir=/let/hafs_grid/generate/grid <br> stretch_fac=1.0001 <br>target_lon={domlon}<br> target_lat={domlat} <br> nest_grids=1 <br> parent_grid_num=1 <br> parent_tile = 6 <br> refine_ratio=3 <br> istart_nest=33 <br> jstart_nest =153 <br> iend_nest=992 <br> jend_nest=872 <br> regional_esg=yes <br> idim_nest=1440 <br> jdim_nest=1080 <br> delx_nest=0.03 <br> dely_nest=0.03 <br> halop2=5 <br> pazi=-180 <br><br>|all_tasks=720 <br> atm_tasks=720 <br> ocn_tasks=60 <br> wav_tasks=60 <br><br> dt_atmos=90 <br> k_split=2 <br> n_split=5 <br> layoutx=30 <br> layouty=20 <br> npx=1441 <br> npy=1081 <br><br> is_moving_nest=.false. <br><br> ccpp_suite_regional=FV3_HAFS_v1_gfdlmp_tedmf <br> ccpp_suite_glob=FV3_HAFS_v1_gfdlmp_tedmf <br> ccpp_suite_nest=FV3_HAFS_v1_gfdlmp_tedmf <br><br> nstf_n1=2 <br> nstf_n2=1 <br> nstf_n3=0 <br> nstf_n4=0 <br> nstf_n5=0|imp_physics=11 <br> iovr=1 <br> dt_inner=45 <br> dnats=1 <br> do_sat_adj=.true. <br> lgfdlmprad=.true. <br><br> restart_interval="240" <br><br> quilting=.true. <br> write_groups=2 <br> write_tasks_per_group=60 <br><br> output_grid=regional_latlon <br> output_grid_cen_lon={domlon} <br> output_grid_cen_lat={domlat} <br> output_grid_lon_span=109.5 <br> output_grid_lat_span=81.6 <br> output_grid_dlon=0.06 <br> output_grid_dlat=0.6|
 
+_Note:_
+> CASE: FV3 resolution<br/>
+LEVS: model vertical levels<br/>
+gtype: grid type: uniform, stretch, nest, or regional<br/>
+stretch_fac: stretching factor for the grid<br/>
+target_lon: center longitude of the highest resolution tile<br/>
+target_lat: center latitude of the highest resolution tile
 
 
 #### Running the cronjob driver 
@@ -351,8 +357,8 @@ To use ncview to view forecast output you can use the following command:<br/>
 $ ncview NETCDF_FORMAT_FILE <br/>
 
 For example:<br/>
-$ ncview atmf012.nc & <br/>
-$ ncview sfcf012.nc & <br/>
+$ ncview atmf012.nc  <br/>
+$ ncview sfcf012.nc  <br/>
 
 This will show the 12-h forecast results.
 
@@ -562,7 +568,25 @@ To plot the final VI and GFS analysis field before VI with the following steps:<
 More information about GrADS: http://cola.gmu.edu/grads/gadoc/gadoc.php. <br/>
 #### Turning on DA
 
-The cronjob driver of Test 3, contains a section that allows to run the test using data assimilation. To enable the data assimilation configuration follow the next steps:<br/>
+The cronjob driver of Test 3, contains a section that allows to run the test using data assimilation.The workflow will look as following:<br/>
+
+```mermaid
+graph LR;
+    launch-->A["atm_prep(_mvnest)"];
+    A["atm_prep(_mvnest)"] -->B["atm_ic(_fgathh)"] & atm_lbc & ocn_prep & obs_prep;
+    B["atm_ic(_fgathh)"] & atm_lbc-->C["atm_init(_fgathh)"];
+    C["atm_init(_fgathh)"]-->D["atm_vi(_fgathh)"];
+    D["atm_vi(_fgathh)"] & obs_prep-->analysis;
+    analysis-->analysis_merge;
+    analysis_merge & ocn_prep-->forecast;
+    forecast-->atm_post & ocn_post & product;
+    atm_post & product & ocn_post-->output;
+    output-->archive;
+    archive-->cleanup;
+    cleanup--->|next forecast cycle|launch;
+```
+
+To enable the data assimilation configuration follow the next steps:<br/>
 
 1. Check and edit cronjob_hafs_tutorial_test3.sh to use ../parm/tutorial/hafs_tutorial_test3a.conf <br/>
 2. Review configuration file ../parm/tutorial/hafs_tutorial_test3a.conf<br/>
@@ -570,7 +594,7 @@ The cronjob driver of Test 3, contains a section that allows to run the test usi
 
 Now, on top of Test 3, data assimilation through GSI is further turned on. More information on DA with application to HAFS can be found [here](https://vlab.noaa.gov/documents/17693964/37831891/Jason_Sippel_and_Yonghui_Weng_1_Overview_on_Hurricane_DA.pdf) and the practical session [here](https://vlab.noaa.gov/documents/17693964/37831891/JungHoon_Shin_Maria_Aristizabal_Bin_Liu_2_Practical_session_coupled_configuration_with_VI_a.pdf). <br/>
 
-The workflow will look as following:<br/>
+
 ![Picture11](https://github.com/user-attachments/assets/9a7e3b88-22c2-4fad-92f9-2348e73741e7)
 
 
