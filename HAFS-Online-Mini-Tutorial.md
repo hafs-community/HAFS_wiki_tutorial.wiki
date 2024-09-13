@@ -606,10 +606,9 @@ The python scripts used to generate the graphs are located in the following Gith
 https://github.com/hafs-community/hafs_graphics<br/>
 
 To clone the repository in your local directory:<br/>
-$ cd /path-of-hafs-directory<br/>
 $ mkdir hafs_graphics<br/>
 $ cd hafs_graphics<br/>
-$ git clone -b production/hafs.v2 https://github.com/hafs-community/hafs_graphics.git ./<br/>
+$ git clone -b feature/hafs.v2.0.1 https://github.com/hafs-community/hafs_graphics.git ./<br/>
 
 The graphics that can be generated include: 
 * ATCF - To plot track and intensity <br/>
@@ -633,12 +632,12 @@ Lastly, you can run the Python scripts manually.
 
 1. Load the Python environment:<br/>
    $ module purge<br/>
-   $ module use /path-of-hafs-directory/sorc/hafs_graphics.fd/emc_graphics/modulefiles<br/>
+   $ module use /path-of-hafs-graphics/modulefiles<br/>
    $ module load graphics.run.hercules<br/>
    $ module list<br/>
 
 2. Locate the Python code:
-   $ cd /path-of-hafs-directory/sorc/hafs_graphics.fd/emc_graphics/ush/python/<br/>
+   $ cd /path-of-hafs-graphics/ush/python/<br/>
 
    There are three directories: _ATCF, atmos, ocean_
    Using the ocean directory as an example, it contains:<br/>
@@ -655,14 +654,12 @@ Lastly, you can run the Python scripts manually.
     ymdh: '2021082712'<br/>
     fhhh: f024<br/>
     trackon: 'yes'<br/>
-    COMhafs: /work2/noaa/hwrf/tutorial/scrub/bliu/hafs_202405_tutorial_test4/com/2021082712/09L
+    COMhafs: /work2/noaa/hwrf/tutorial/scrub/bliu/hafs_202405_tutorial_test4/com/2021082712/09L<br/>
     cartopyDataDir: /work/noaa/hwrf/noscrub/local/share/cartopy<br/>
 
 4. Run a Python script:<br/>
-  _To avoid core dump error on Hercules: $ export QT_QPA_PLATFORM=offscreen_ <br/>
   $ ipython <br/>
-  $ run plot_storm_ohc.py<br/>
-  $ module load imagemagick <br/>
-  $ display IDALIA10L.2023082718.HFSA.ocean.storm_ohc.f024.png<br/>
+  $ run plot_sst.py<br/>
+  $ display IDALIA10L.2023082718.HFSA.ocean.sst.f024.png<br/>
 
   
