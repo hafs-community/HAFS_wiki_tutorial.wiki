@@ -639,7 +639,7 @@ Lastly, you can run the Python scripts manually.
 2. Locate the Python code:
    $ cd /path-of-hafs-graphics/ush/python/<br/>
 
-   There are three directories: _ATCF, atmos, ocean_
+   There are three directories: _ATCF, atmos, ocean_.
    Using the ocean directory as an example, it contains:<br/>
    - plot_* files: scripts that produce the figures<br/>
    - plot_ocean.yml: file that needs to be edited with the location of the HAFS output and storm information<br/>
