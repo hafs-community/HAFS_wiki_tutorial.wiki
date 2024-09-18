@@ -8,7 +8,7 @@ The examples in this tutorial are tailored be run on the Mississippi State Unive
  
 ### 1. MSU account to access to MSU-HPC
 
-To get a MSU-HPC, contact your project's Account Manager to submit an account request. Once the account is fully set up, you can log in to MSU-HPC. To log in to Orion or Hercules via SSH, you will have to use your MSU account username, MSU password, and Duo two-factor authentication. 
+To get a MSU-HPC account, contact your project's Account Manager to submit a request. Once the account is fully set up, you can log in to the MSU-HPC. To log in to Orion or Hercules via SSH, you will have to use your MSU account username, MSU password, and Duo two-factor authentication. 
 
 ### 2. MSU login 
 
@@ -19,15 +19,11 @@ Hercules/Orion login nodes are available externally via SSH:
 
 ### 3. Setting up proper environment
 
-After logging into Hercules/Orion, the next step is to set up the proper shell environment. To do so, you can edit ~/.bashrc and source ~/.bashrc.
-
-**Edit .bashrc and add the following:**<br/>
+After logging into Hercules/Orion, the next step is to set up the proper shell environment. To do so, you can edit and source ~/.bashrc:
 
 $ vi ~/.bashrc <br/>
 > module use /apps/contrib/modulefiles <br/>
 module load rocoto <br/>
-
-**Then source .bashrc:**<br/>
 
 $ source ~/.bashrc
 
@@ -37,7 +33,7 @@ This section provides the instructions to obtain the source code from the HAFS G
 
 ### 1. Creating directory 
 
-Before cloning the HAFS repository, you will need to create a directory to copy the source code and run HAFS, to keep the tutorial tests separate from other work: 
+Before cloning the HAFS repository, you will need to create a directory to copy the source code and run HAFS to keep the tutorial tests separate from other work: 
 
 $ mkdir -p /path-of-hafs-directory/<br/>
 $ cd /path-of-hafs-directory/<br/>
@@ -68,7 +64,7 @@ This step could take ~30 mins or longer. If you got any errors during this step,
 The install_hafs.sh script conducts the following steps:<br/>
 - Runs ./build_all.sh to build executables for all HAFS subcomponents and tools
 * Runs build_forecast.sh, build_post.sh, build_tracker.sh, build_utils.sh, build_tools.sh, build_gsi.sh, build_hycom_utils.sh, build_ww3_utils.sh
-- The above build_*.sh can also runs individually to build the specific subcomponent only
+- The above build_*.sh can also run individually to build the specific subcomponent only
 * Runs ./install_all.sh to copy and install all executables
 - Runs ./link_fix.sh to link fix directories and files
 * Copies platform specific system.conf file
@@ -94,15 +90,15 @@ syndat=/work/noaa/hwrf/noscrub/input/SYNDAT-PLUS<br/>
 
 _Note: This example uses the EMC hurricane team configuration. You may need to modify the settings to suite your preferences._ <br/>
 >_For reference:_<br/>
-_disk_project: Project name for disk space._<br/>
-_tape_project: [HPSS](https://hafs.readthedocs.io/en/develop/Reference/Glossary.html#term-HPSS) project name._<br/>
+_disk_project: Project name for disk space_<br/>
+_tape_project: [HPSS](https://hafs.readthedocs.io/en/develop/Reference/Glossary.html#term-HPSS) project name_<br/>
 _cpu_account: CPU account name for submitting jobs to the batch system (may be the same as disk_project)_<br/>
 _archive=disk: Archive location (make sure you have write permission)_<br/>
 _CDSAVE: HAFS parent directory_<br/>
 _CDNOSCRUB: Track files will be copied to this location — contents will not be scrubbed (user must have write permission)_<br/>
 _CDSCRUB: Scrubbed directory for large work files. If scrub is set to yes, this directory will be removed (user must have write permission)_<br/>
 
-To run HAFS, change directories and go to the /rocoto directory to modify the workflow driver (e.g. cronjob_hafs.sh). Make sure HOMEhafs is correct.<br/>
+To run HAFS, go to the /rocoto directory to modify the workflow driver (e.g. cronjob_hafs.sh). Make sure HOMEhafs is correct.<br/>
 
 $ cd /path-of-hafs-directory/rocoto<br/>
 $ vi cronjob_hafs.sh <br/>
