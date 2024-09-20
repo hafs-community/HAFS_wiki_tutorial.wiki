@@ -202,7 +202,7 @@ Before running the cronjob driver, review the configuration of the run, to make 
 
 | [config]             | [grid]               | [forecast] | # GFDL MP related options |
 |----------------------|----------------------|------------|---------------------------|
-|run_atm_mvnest=no <br> run_wave=no<br>run_ocean=no <br> ocean_model=hycom <br><br> run_atm_init=no <br> run_atm_init_fgat=no <br> run_atm_init_ens=no <br> run_atm_merge=no <br> run_atm_merge_fgat=no <br> run_atm_merge_ens=no <br> run_atm_vi=no <br> run_atm_vi_fgat=no <br> run_atm_vi_ens=no <br> run_gsi=no <br> gsi_d01=no <br> gsi_d02=no <br> run_analysis_merge=no <br> run_analysis_merge_ens=no <br> run_fgat=no <br> run_envar=no <br> run_ensda=no <br> run_enkf=no <br><br> ictype=gfsgrib2ab_0p25|CASE=C512 <br> gtype=regional <br> gridfixdir=/let/hafs_grid/generate/grid <br> stretch_fac=1.0001 <br>target_lon={domlon}<br> target_lat={domlat} <br> nest_grids=1 <br> parent_grid_num=1 <br> parent_tile = 6 <br> refine_ratio=3 <br> istart_nest=33 <br> jstart_nest =153 <br> iend_nest=992 <br> jend_nest=872 <br> regional_esg=yes <br> idim_nest=1440 <br> jdim_nest=1080 <br> delx_nest=0.03 <br> dely_nest=0.03 <br> halop2=5 <br> pazi=-180 <br><br>|all_tasks=720 <br> atm_tasks=720 <br> ocn_tasks=60 <br> wav_tasks=60 <br><br> dt_atmos=90 <br> k_split=2 <br> n_split=5 <br> layoutx=30 <br> layouty=20 <br> npx=1441 <br> npy=1081 <br><br> is_moving_nest=.false. <br><br> ccpp_suite_regional=FV3_HAFS_v1_gfdlmp_tedmf <br> ccpp_suite_glob=FV3_HAFS_v1_gfdlmp_tedmf <br> ccpp_suite_nest=FV3_HAFS_v1_gfdlmp_tedmf <br><br> nstf_n1=2 <br> nstf_n2=1 <br> nstf_n3=0 <br> nstf_n4=0 <br> nstf_n5=0|imp_physics=11 <br> iovr=1 <br> dt_inner=45 <br> dnats=1 <br> do_sat_adj=.true. <br> lgfdlmprad=.true. <br><br> restart_interval="240" <br><br> quilting=.true. <br> write_groups=2 <br> write_tasks_per_group=60 <br><br> output_grid=regional_latlon <br> output_grid_cen_lon={domlon} <br> output_grid_cen_lat={domlat} <br> output_grid_lon_span=109.5 <br> output_grid_lat_span=81.6 <br> output_grid_dlon=0.06 <br> output_grid_dlat=0.6|
+|run_atm_mvnest=no <br> run_wave=no<br>run_ocean=no <br> ocean_model=hycom <br><br> run_atm_init=no <br> run_atm_init_fgat=no <br> run_atm_init_ens=no <br> run_atm_merge=no <br> run_atm_merge_fgat=no <br> run_atm_merge_ens=no <br> run_atm_vi=no <br> run_atm_vi_fgat=no <br> run_atm_vi_ens=no <br> run_gsi=no <br> gsi_d01=no <br> gsi_d02=no <br> run_analysis_merge=no <br> run_analysis_merge_ens=no <br> run_fgat=no <br> run_envar=no <br> run_ensda=no <br> run_enkf=no <br><br> ictype=gfsgrib2ab_0p25|CASE=C512 <br> gtype=regional <br> gridfixdir=/let/hafs_grid/generate/grid <br> stretch_fac=1.0001 <br>target_lon={domlon}<br> target_lat={domlat} <br> nest_grids=1 <br> parent_grid_num=1 <br> parent_tile=6 <br> refine_ratio=3 <br> istart_nest=33 <br> jstart_nest=153 <br> iend_nest=992 <br> jend_nest=872 <br> regional_esg=yes <br> idim_nest=1440 <br> jdim_nest=1080 <br> delx_nest=0.03 <br> dely_nest=0.03 <br> halop2=5 <br> pazi=-180 <br><br>|all_tasks=720 <br> atm_tasks=720 <br> ocn_tasks=60 <br> wav_tasks=60 <br><br> dt_atmos=90 <br> k_split=2 <br> n_split=5 <br> layoutx=30 <br> layouty=20 <br> npx=1441 <br> npy=1081 <br><br> is_moving_nest=.false. <br><br> ccpp_suite_regional=FV3_HAFS_v1_gfdlmp_tedmf <br> ccpp_suite_glob=FV3_HAFS_v1_gfdlmp_tedmf <br> ccpp_suite_nest=FV3_HAFS_v1_gfdlmp_tedmf <br><br> nstf_n1=2 <br> nstf_n2=1 <br> nstf_n3=0 <br> nstf_n4=0 <br> nstf_n5=0|imp_physics=11 <br> iovr=1 <br> dt_inner=45 <br> dnats=1 <br> do_sat_adj=.true. <br> lgfdlmprad=.true. <br><br> restart_interval="240" <br><br> quilting=.true. <br> write_groups=2 <br> write_tasks_per_group=60 <br><br> output_grid=regional_latlon <br> output_grid_cen_lon={domlon} <br> output_grid_cen_lat={domlat} <br> output_grid_lon_span=109.5 <br> output_grid_lat_span=81.6 <br> output_grid_dlon=0.06 <br> output_grid_dlat=0.6|
 
 _Note:_
 > CASE: FV3 resolution<br/>
@@ -215,7 +215,7 @@ target_lat: center latitude of the highest resolution tile
 
 #### Running the cronjob driver 
 
-After reviewing the configuration, it is time to run the driver. To do so change back into the rocoto directory and execute the driver. <br/>
+After reviewing the configuration, it is time to run the driver. To do so, go to the rocoto directory and execute the driver. <br/>
 
 1. Manually:<br/>
    $ ./cronjob_hafs_tutorial_test0.sh
@@ -334,7 +334,7 @@ $ ls /work2/noaa/hwrf/tutorial/scrub/${USER}/hafs_202405_tutorial_test0/com/2021
 
 #### Viewing results using NCVIEW
 
-After successfully running HAFS, check forecast job log and results use ncview to view forecast history outputs (atmfhhh.nc,sfcfhhh.nc, e.g.).<br/>
+After successfully running HAFS, check forecast job log and results, and use ncview to view forecast history outputs (atmfhhh.nc,sfcfhhh.nc, e.g.).<br/>
 
 Load the necessary modules:<br/>
 $ module load intel-oneapi-compilers/2024.1.0 <br/>
@@ -359,7 +359,7 @@ This will show the 12-h forecast results.
 
 ### Test 1: Regional storm-focused moving-nesting configuration
 
-The test described in this section is similar to Test 0, but using a moving nest. This test uses a 12-km resolution parent domain with a 4-km resolution storm-following moving nest. For initial conditions (IC), the test will use the GFS NetCDF format analysis, and the 0.25 degree resolution grib2 format forecast for lateral boundary conditions (LBC). The test is a cold start run from GFS, and vortex initialization or data assimilation will not be used. The test uses an atmospheric-only configuration, with no ocean coupling, and employs the HAFSv2A-like NATL physics suite (with Thompson microphysics). The workflow is similar to the workflow for Test 0, with the addition of the atm_prep_mvnest job.  <br/>
+The test described in this section is similar to Test 0, but using a moving nest. This test uses a 12-km resolution parent domain with a 4-km resolution storm-following moving nest. For initial conditions (IC), the test will use the GFS NetCDF format analysis, and the 0.25 degree resolution grib2 format forecast for lateral boundary conditions (LBC). The test is a cold start run from GFS, and vortex initialization or data assimilation will not be used. The test uses an atmospheric-only configuration, with no ocean coupling, and employs a HAFSv2A-like NATL physics suite (with Thompson microphysics). The workflow is similar to the workflow for Test 0, with the addition of the atm_prep_mvnest job.  <br/>
 
 ```mermaid
 graph LR;
@@ -397,11 +397,11 @@ iend_nest=CRES+(idim_nest/refine_ratio)<br/>
 jstart_nest=CRES-(jdim_nest/refine_ratio)+1<br/>
 jend_nest=CRES+(jdim_nest/refine_ratio)<br/>
 >
->First column for regional parent, 2nd column for nest:<br/>
+>First column for regional parent, second column for nest:<br/>
 i/jdim: domain dimension sizes<br/>
 delx/y: super grid spacing in degree, actual compute grid spacing=2*delx/y
 >
->atm_tasks = parent's (layoutx * layouty) + nest's (layoutx * layouty) + write_groups * write_tasks_per_group)<br/>
+>atm_tasks = parent's (layoutx * layouty) + nest's (layoutx * layouty) + (write_groups * write_tasks_per_group)<br/>
 atm_tasks = 12x20 + 12x20 +3x20 = 540<br/>
 For uncoupled (atmosphere-only) forecast, all_tasks = atm_tasks<br/>
 >
